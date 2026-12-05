@@ -1,13 +1,13 @@
 gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
 Fish River near Silver Hill,02378500,Baldwin County,https://gulfcoastgauges.com/usgs/fish-river-near-silver-hill.html,0.74,7.14,2026-12-04T23:30:00Z,2026-12-04 17:30:00 CST,6.4,11
-Styx River near Loxley at Smiths Siding,02377560,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-loxley-at-smiths-siding.html,3.97,7.45,2026-12-05T02:15:00Z,2026-12-04 20:15:00 CST,3.48,14
-Styx River near Elsanor,02377570,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-elsanor.html,1.76,4.68,2026-12-05T02:00:00Z,2026-12-04 20:00:00 CST,2.92,12
+Styx River near Loxley at Smiths Siding,02377560,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-loxley-at-smiths-siding.html,3.97,7.46,2026-12-05T03:15:00Z,2026-12-04 21:15:00 CST,3.49,14
+Styx River near Elsanor,02377570,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-elsanor.html,1.76,4.97,2026-12-05T03:00:00Z,2026-12-04 21:00:00 CST,3.21,12
 Mobile River at Barry Steamplant near Bucks (intake),02470630,Mobile County,https://gulfcoastgauges.com/usgs/mobile-river-at-barry-steamplant-near-bucks-intake.html,2.99,3.99,2026-12-05T02:45:00Z,2026-12-04 20:45:00 CST,1.0,12
 Big Escambia Creek at Sardine Br near Stanley Crossroad,02374950,Escambia County,https://gulfcoastgauges.com/usgs/big-escambia-creek-at-sardine-br-near-stanley-crossroad.html,1.03,1.03,2026-12-03T19:30:00Z,2026-12-03 13:30:00 CST,0.0,12
 Murder Creek at State Highway 41 at Brewton,02374700,Escambia County,https://gulfcoastgauges.com/usgs/murder-creek-at-state-highway-41-at-brewton.html,10.24,10.23,2026-12-03T19:45:00Z,2026-12-03 13:45:00 CST,-0.01,22
 Big Escambia Creek at Flomaton,02375000,Escambia County,https://gulfcoastgauges.com/usgs/big-escambia-creek-at-flomaton.html,7.15,7.19,2026-12-04T15:15:00Z,2026-12-04 09:15:00 CST,0.04,19
 Burnt Corn Creek at State Highway 41 near Brewton,02374745,Escambia County,https://gulfcoastgauges.com/usgs/burnt-corn-creek-at-state-highway-41-near-brewton.html,3.32,3.31,2026-12-03T19:45:00Z,2026-12-03 13:45:00 CST,-0.01,16
-Escatawpa River near Wilmer,02479500,Mobile County,https://gulfcoastgauges.com/usgs/escatawpa-river-near-wilmer.html,8.38,8.37,2026-12-03T20:00:00Z,2026-12-03 14:00:00 CST,-0.01,23
+Escatawpa River near Wilmer,02479500,Mobile County,https://gulfcoastgauges.com/usgs/escatawpa-river-near-wilmer.html,8.38,8.38,2026-12-05T03:00:00Z,2026-12-04 21:00:00 CST,0.0,23
 Conecuh River at State Highway 41 near Brewton,02374250,Escambia County,https://gulfcoastgauges.com/usgs/conecuh-river-at-state-highway-41-near-brewton.html,9.25,9.67,2026-12-05T02:30:00Z,2026-12-04 20:30:00 CST,0.42,27
 Tombigbee River at Steamplant near Leroy,02470050,Washington County,https://gulfcoastgauges.com/usgs/tombigbee-river-at-steamplant-near-leroy.html,1.66,3.82,2026-12-05T03:00:00Z,2026-12-04 21:00:00 CST,2.16,24
 Blackwater River near Bradley,02369800,Escambia County,https://gulfcoastgauges.com/usgs/blackwater-river-near-bradley.html,0.72,0.75,2026-12-04T20:00:00Z,2026-12-04 14:00:00 CST,0.03,
