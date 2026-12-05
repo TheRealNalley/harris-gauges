@@ -1,7 +1,7 @@
 gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
 Fish River near Silver Hill,02378500,Baldwin County,https://gulfcoastgauges.com/usgs/fish-river-near-silver-hill.html,0.74,7.14,2026-12-04T23:30:00Z,2026-12-04 17:30:00 CST,6.4,11
 Styx River near Loxley at Smiths Siding,02377560,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-loxley-at-smiths-siding.html,3.97,7.46,2026-12-05T03:15:00Z,2026-12-04 21:15:00 CST,3.49,14
-Styx River near Elsanor,02377570,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-elsanor.html,1.76,5.36,2026-12-05T06:00:00Z,2026-12-05 00:00:00 CST,3.6,12
+Styx River near Elsanor,02377570,Baldwin County,https://gulfcoastgauges.com/usgs/styx-river-near-elsanor.html,1.76,5.37,2026-12-05T07:00:00Z,2026-12-05 01:00:00 CST,3.61,12
 Mobile River at Barry Steamplant near Bucks (intake),02470630,Mobile County,https://gulfcoastgauges.com/usgs/mobile-river-at-barry-steamplant-near-bucks-intake.html,2.99,4.03,2026-12-05T04:45:00Z,2026-12-04 22:45:00 CST,1.04,12
 Big Escambia Creek at Sardine Br near Stanley Crossroad,02374950,Escambia County,https://gulfcoastgauges.com/usgs/big-escambia-creek-at-sardine-br-near-stanley-crossroad.html,1.03,1.03,2026-12-03T19:30:00Z,2026-12-03 13:30:00 CST,0.0,12
 Murder Creek at State Highway 41 at Brewton,02374700,Escambia County,https://gulfcoastgauges.com/usgs/murder-creek-at-state-highway-41-at-brewton.html,10.24,10.23,2026-12-03T19:45:00Z,2026-12-03 13:45:00 CST,-0.01,22
