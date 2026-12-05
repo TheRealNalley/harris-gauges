@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/all.xml" rel="self" type="application/rss+xml"/>
 <description>Every region from the Rio Grande to Apalachicola. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 05 Dec 2026 08:20:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:35:04 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 4 at 7:36PM CST until December 6 at 6:00AM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.bc2bc6016a62bc67945dd2fe557a41490d374c0a.001.1</guid><pubDate>Sat, 05 Dec 2026 01:36:00 GMT</pubDate><description>Flood Warning issued December 4 at 7:36PM CST until December 6 at 6:00AM CST by NWS Mobile AL Issued Dec 4, 2026 at 7:36 PM CST, expires Dec 5, 2026 at 7:45 AM CST. Area: George, MS; Greene, MS.
 
 ...The National Weather Service in Mobile has issued a Flood Warning
@@ -55,35 +55,6 @@ the road will become impassable very quickly.
 - Forecast...The river will rise above flood stage tonight with a
 maximum value of 8.5 feet tomorrow morning. It will fall below
 flood stage early tomorrow afternoon.
-- Flood stage is 8.0 feet.
-- Flood History...This crest compares to a previous crest of 8.5
-feet on 01/14/1992.
-- http://www.weather.gov/safety/flood Text as issued by NWS New Orleans LA.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 4 at 8:28AM CST until December 5 at 8:00PM CST by NWS New Orleans LA</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.7d65dcd3102ffd46dac01de728d2a3399d04bf0a.001.1</guid><pubDate>Fri, 04 Dec 2026 14:28:00 GMT</pubDate><description>Flood Warning issued December 4 at 8:28AM CST until December 5 at 8:00PM CST by NWS New Orleans LA Issued Dec 4, 2026 at 8:28 AM CST, expires Dec 5, 2026 at 2:30 AM CST. Area: Harrison, MS.
-
-...The National Weather Service in New Orleans has issued a Flood
-Warning for the following rivers in Mississippi...
-
-Wolf River Above Gulfport affecting Harrison County.
-
-For the Wolf River...including Landon, Gulfport...Minor flooding is
-forecast.
-
-* WHAT...Minor flooding is forecast.
-
-* WHERE...Wolf River above Gulfport.
-
-* WHEN...From late tonight to Saturday evening.
-
-* IMPACTS...At 8.0 feet, Bells Ferry Road will begin to flood. There
-will be water over the access road just upstream of the bridge and
-the road will become impassable very quickly.
-
-* ADDITIONAL DETAILS...
-- At 7:45 AM CST Friday the stage was 3.0 feet.
-- Bankfull stage is 7.0 feet.
-- Forecast...The river will rise above flood stage overnight to a
-crest of 8.5 feet Saturday morning.
 - Flood stage is 8.0 feet.
 - Flood History...This crest compares to a previous crest of 8.5
 feet on 01/14/1992.
