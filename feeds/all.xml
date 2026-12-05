@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Gulf Coast Gauges: Every region, Texas to Florida</title>
+<link>https://gulfcoastgauges.com/</link>
+<atom:link href="https://gulfcoastgauges.com/feeds/all.xml" rel="self" type="application/rss+xml"/>
+<description>Every region from the Rio Grande to Apalachicola. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
+<language>en-us</language><ttl>15</ttl>
+<lastBuildDate>Sat, 05 Dec 2026 02:35:03 GMT</lastBuildDate>
+<item><title>Flood Warning: Flood Warning issued December 4 at 7:36PM CST until December 6 at 6:00AM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.bc2bc6016a62bc67945dd2fe557a41490d374c0a.001.1</guid><pubDate>Sat, 05 Dec 2026 01:36:00 GMT</pubDate><description>Flood Warning issued December 4 at 7:36PM CST until December 6 at 6:00AM CST by NWS Mobile AL Issued Dec 4, 2026 at 7:36 PM CST, expires Dec 5, 2026 at 7:45 AM CST. Area: George, MS; Greene, MS.
+
+...The National Weather Service in Mobile has issued a Flood Warning
+for the following rivers in Mississippi...
+
+Chickasawhay At Leakesville affecting Greene and George Counties.
+
+For the Chickasawhay River...including Leakesville...Minor flooding
+is forecast.
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Chickasawhay at Leakesville.
+
+* WHEN...From Saturday evening to Sunday morning.
+
+* IMPACTS...At 20.0 feet, Flooding of lowlands will occur.
+
+* ADDITIONAL DETAILS...
+- At 7:15 PM CST Friday the stage was 18.7 feet.
+- Forecast...The river is expected to rise to a crest of 20.0 feet
+tomorrow evening. It will then fall below flood stage early
+Sunday morning.
+- Flood stage is 20.0 feet. Text as issued by NWS Mobile AL.</description></item>
+<item><title>Flood Warning: Flood Warning issued December 4 at 7:19PM CST until December 5 at 8:00PM CST by NWS New Orleans LA</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.cacc65dd157552dbd3717761ffc5cf65ac658813.001.1</guid><pubDate>Sat, 05 Dec 2026 01:19:00 GMT</pubDate><description>Flood Warning issued December 4 at 7:19PM CST until December 5 at 8:00PM CST by NWS New Orleans LA Issued Dec 4, 2026 at 7:19 PM CST, expires Dec 5, 2026 at 1:30 PM CST. Area: Harrison, MS.
+
+...The Flood Warning continues for the following rivers in
+Mississippi...
+
+Wolf River Above Gulfport affecting Harrison County.
+
+For the Wolf River...including Gulfport...Minor flooding is forecast.
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Wolf River above Gulfport.
+
+* WHEN...From late tonight to Saturday evening.
+
+* IMPACTS...At 8.0 feet, Bells Ferry Road will begin to flood. There
+will be water over the access road just upstream of the bridge and
+the road will become impassable very quickly.
+
+* ADDITIONAL DETAILS...
+- At 6:45 PM CST Friday the stage was 5.8 feet.
+- Bankfull stage is 7.0 feet.
+- Forecast...The river will rise above flood stage tonight with a
+maximum value of 8.5 feet tomorrow morning. It will fall below
+flood stage early tomorrow afternoon.
+- Flood stage is 8.0 feet.
+- Flood History...This crest compares to a previous crest of 8.5
+feet on 01/14/1992.
+- http://www.weather.gov/safety/flood Text as issued by NWS New Orleans LA.</description></item>
+<item><title>Flood Warning: Flood Warning issued December 4 at 8:28AM CST until December 5 at 8:00PM CST by NWS New Orleans LA</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.7d65dcd3102ffd46dac01de728d2a3399d04bf0a.001.1</guid><pubDate>Fri, 04 Dec 2026 14:28:00 GMT</pubDate><description>Flood Warning issued December 4 at 8:28AM CST until December 5 at 8:00PM CST by NWS New Orleans LA Issued Dec 4, 2026 at 8:28 AM CST, expires Dec 5, 2026 at 2:30 AM CST. Area: Harrison, MS.
+
+...The National Weather Service in New Orleans has issued a Flood
+Warning for the following rivers in Mississippi...
+
+Wolf River Above Gulfport affecting Harrison County.
+
+For the Wolf River...including Landon, Gulfport...Minor flooding is
+forecast.
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Wolf River above Gulfport.
+
+* WHEN...From late tonight to Saturday evening.
+
+* IMPACTS...At 8.0 feet, Bells Ferry Road will begin to flood. There
+will be water over the access road just upstream of the bridge and
+the road will become impassable very quickly.
+
+* ADDITIONAL DETAILS...
+- At 7:45 AM CST Friday the stage was 3.0 feet.
+- Bankfull stage is 7.0 feet.
+- Forecast...The river will rise above flood stage overnight to a
+crest of 8.5 feet Saturday morning.
+- Flood stage is 8.0 feet.
+- Flood History...This crest compares to a previous crest of 8.5
+feet on 01/14/1992.
+- http://www.weather.gov/safety/flood Text as issued by NWS New Orleans LA.</description></item>
+<item><title>Galveston Railroad Bridge: at or above NWS moderate</title><link>https://gulfcoastgauges.com/tides/galveston-railroad-bridge.html</link><guid isPermaLink="false">over|tides/galveston-railroad-bridge.html|2026-12-03T22:06:00+00:00</guid><pubDate>Thu, 03 Dec 2026 22:20:04 GMT</pubDate><description>Reading 3.08 ft at Dec 3, 2026 at 4:06 PM CST: at or above NWS moderate. NOAA tide gauge, Galveston County, Houston. The latest reading and its history: https://gulfcoastgauges.com/tides/galveston-railroad-bridge.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Dickinson Bayou at FM 646: 7.0 ft above top of bank</title><link>https://gulfcoastgauges.com/galveston-county-drainage-district-1/dickinson-bayou-at-fm-646.html</link><guid isPermaLink="false">over|galveston-county-drainage-district-1/dickinson-bayou-at-fm-646.html|2026-12-02T20:27:26+00:00</guid><pubDate>Wed, 02 Dec 2026 20:35:03 GMT</pubDate><description>Reading 17.85 ft at Dec 2, 2026 at 2:27 PM CST: 7.0 ft above top of bank. Galveston County Drainage District 1 gauge, Houston–Galveston. The latest reading and its history: https://gulfcoastgauges.com/galveston-county-drainage-district-1/dickinson-bayou-at-fm-646.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Morgans Point, Barbours Cut: at or above NWS major</title><link>https://gulfcoastgauges.com/tides/morgans-point-barbours-cut.html</link><guid isPermaLink="false">over|tides/morgans-point-barbours-cut.html|2026-12-02T16:12:00+00:00</guid><pubDate>Wed, 02 Dec 2026 16:20:04 GMT</pubDate><description>Reading 6.19 ft at Dec 2, 2026 at 10:12 AM CST: at or above NWS major. NOAA tide gauge, Harris County, Houston. The latest reading and its history: https://gulfcoastgauges.com/tides/morgans-point-barbours-cut.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Tickfaw River at Holden: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/tickfaw-river-at-holden.html</link><guid isPermaLink="false">over|usgs/tickfaw-river-at-holden.html|2026-12-02T02:45:00+00:00</guid><pubDate>Wed, 02 Dec 2026 03:05:04 GMT</pubDate><description>Reading 17.38 ft at Dec 1, 2026 at 8:45 PM CST: at or above minor flood stage. USGS gauge, Livingston Parish, Baton Rouge. The latest reading and its history: https://gulfcoastgauges.com/usgs/tickfaw-river-at-holden.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+</channel></rss>
