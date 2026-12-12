@@ -1,6 +1,4 @@
 reading_time_utc,reading_time_central,gage_height_ft,approval_status
-2026-09-13T08:00:00Z,2026-09-13 03:00:00 CDT,1.53,Provisional
-2026-09-13T08:05:00Z,2026-09-13 03:05:00 CDT,1.51,Provisional
 2026-09-13T08:15:00Z,2026-09-13 03:15:00 CDT,1.47,Provisional
 2026-09-13T08:20:00Z,2026-09-13 03:20:00 CDT,1.46,Provisional
 2026-09-13T08:30:00Z,2026-09-13 03:30:00 CDT,1.44,Provisional
@@ -11770,3 +11768,4 @@ reading_time_utc,reading_time_central,gage_height_ft,approval_status
 2026-12-12T07:05:00Z,2026-12-12 01:05:00 CST,1.88,Provisional
 2026-12-12T07:20:00Z,2026-12-12 01:20:00 CST,1.85,Provisional
 2026-12-12T07:35:00Z,2026-12-12 01:35:00 CST,1.83,Provisional
+2026-12-12T07:50:00Z,2026-12-12 01:50:00 CST,1.81,Provisional

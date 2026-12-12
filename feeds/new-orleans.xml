@@ -5,6 +5,6 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/new-orleans.xml" rel="self" type="application/rss+xml"/>
 <description>Jefferson, Orleans, Plaquemines, St. Bernard, St. Charles, St. James, St. John the Baptist, St. Tammany, Tangipahoa and Washington parishes. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 12 Dec 2026 07:50:04 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 08:05:03 GMT</lastBuildDate>
 <item><title>Pilots Station East, S.W. Pass: at or above NOAA minor HTF</title><link>https://gulfcoastgauges.com/tides/pilots-station-east-s-w-pass.html</link><guid isPermaLink="false">over|tides/pilots-station-east-s-w-pass.html|2026-12-10T01:36:00+00:00</guid><pubDate>Thu, 10 Dec 2026 01:50:03 GMT</pubDate><description>Reading 1.70 ft at Dec 9, 2026 at 7:36 PM CST: at or above NOAA minor HTF. NOAA tide gauge, Plaquemines Parish, New Orleans. The latest reading and its history: https://gulfcoastgauges.com/tides/pilots-station-east-s-w-pass.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 </channel></rss>
