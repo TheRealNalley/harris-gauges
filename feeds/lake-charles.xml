@@ -5,6 +5,6 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/lake-charles.xml" rel="self" type="application/rss+xml"/>
 <description>Allen, Beauregard, Calcasieu, Cameron and Jefferson Davis parishes. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 12 Dec 2026 04:50:04 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:05:03 GMT</lastBuildDate>
 <item><title>Calcasieu Pass: at or above NWS moderate</title><link>https://gulfcoastgauges.com/tides/calcasieu-pass.html</link><guid isPermaLink="false">over|tides/calcasieu-pass.html|2026-12-06T18:54:00+00:00</guid><pubDate>Sun, 06 Dec 2026 19:05:05 GMT</pubDate><description>Reading 3.88 ft at Dec 6, 2026 at 12:54 PM CST: at or above NWS moderate. NOAA tide gauge, Cameron Parish, Lake Charles. The latest reading and its history: https://gulfcoastgauges.com/tides/calcasieu-pass.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 </channel></rss>
