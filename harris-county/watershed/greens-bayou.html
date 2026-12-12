@@ -1,0 +1,359 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Greens Bayou Watershed Water Levels – 13 Gauges</title><meta name="description" content="Current readings from all 13 Harris County Flood Warning System stream gauges in the Greens Bayou watershed, with distance to top of bank and 7-day history for each."><link rel="canonical" href="https://gulfcoastgauges.com/harris-county/watershed/greens-bayou.html"><meta property="og:title" content="Greens Bayou Watershed Water Levels – 13 Gauges"><meta property="og:description" content="Current readings from all 13 Harris County Flood Warning System stream gauges in the Greens Bayou watershed, with distance to top of bank and 7-day history for each."><meta property="og:type" content="website"><meta property="og:url" content="https://gulfcoastgauges.com/harris-county/watershed/greens-bayou.html"><meta property="og:site_name" content="Gulf Coast Gauges"><meta property="og:image" content="https://gulfcoastgauges.com/og/watershed-greens-bayou.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://gulfcoastgauges.com/og/watershed-greens-bayou.png"><meta name="built" content="2026-12-12T02:35:03.667819+00:00"><link rel="alternate" type="application/rss+xml" title="Gulf Coast Gauges: Greens Bayou watershed" href="https://gulfcoastgauges.com/feeds/watershed/greens-bayou.xml"><link rel="icon" href="/assets/favicon.ico" sizes="any"><link rel="icon" href="/assets/favicon-32.png" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><style>
+:root{--bg:#fff;--fg:#14181f;--muted:#5b6472;--line:#e3e7ee;--accent:#1d4ed8;--warn:#b45309;
+--card:#f7f9fc;--over:#e03131;--near:#f08c00;--below:#3b6fd8;--alert:#e0b000;--r:10px;--rs:8px}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e8edf5;--muted:#9aa6b5;
+--line:#232b36;--accent:#7aa2ff;--card:#141b24;--over:#ff6b6b;--near:#ffa94d;--below:#74a0ff;
+--alert:#fcc419}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,
+-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 18px 56px}
+.wrap>p,.wrap>ul,.wrap>ol,.wrap>h3,.wrap>.note,.wrap>details,.wrap>blockquote{max-width:780px}
+a{color:var(--accent);text-underline-offset:2px;text-decoration-thickness:1px}
+td a,th a,nav a,.fnav a,nav.crumb a,footer a,.regions a,h3.state a,.results a,.rn-tile,.smap a{text-decoration:none}
+td a:hover,nav a:hover,.fnav a:hover,nav.crumb a:hover,footer a:hover,h3.state a:hover{text-decoration:underline}
+nav.jump a:hover{text-decoration:none}
+table.stack{width:100%}
+nav.crumb{font-size:13px;color:var(--muted);margin-bottom:14px}
+h1{font-size:27px;line-height:1.25;margin:.2em 0 .1em}
+h2{font-size:19px;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 18px}
+.now{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.big{font-size:38px;font-weight:650;letter-spacing:-.02em;line-height:1.1}
+.now dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin:14px 0 0}
+.now dt{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.now dd{margin:2px 0 0;font-size:16px;font-weight:550}
+table{border-collapse:collapse;width:auto;min-width:min(100%,780px);font-size:14px;margin-top:8px}
+tbody tr:hover{background:var(--card)}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.chart{width:100%;height:auto;display:block;margin:10px 0 4px}
+.grid{stroke:var(--line);stroke-width:1}
+.trace{fill:none;stroke:var(--accent);stroke-width:2}
+.bar{fill:var(--accent);opacity:.75}
+.band{fill:var(--accent);opacity:.1}
+.rain{fill:#0891b2;opacity:.7}
+.bank{stroke:var(--warn);stroke-width:1.5;stroke-dasharray:5 4}
+.banklab,.ylab,.xlab{font-size:10px;fill:var(--muted)}
+.banklab{fill:var(--warn)}
+.muted{color:var(--muted)}
+.note{background:var(--card);border-left:3px solid var(--warn);padding:12px 14px;
+border-radius:0 var(--r) var(--r) 0;font-size:14px}
+footer{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--line);font-size:13px;
+color:var(--muted)}
+footer p{margin:.5em 0}
+h3{font-size:16px;margin:1.6em 0 .2em}
+td.n,td.nw{white-space:nowrap}
+@media (max-width:560px){table{font-size:13px}th,td{padding:6px 5px}}
+.brand{display:inline-block;margin:0 0 14px}.brand img{display:block;height:30px;width:auto}
+.hero{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:10px;margin:14px 0 18px}
+.cap{font-size:13px;color:var(--muted);margin:0 0 1em}
+
+textarea.snip{width:100%;font:12px/1.5 ui-monospace,Consolas,monospace;padding:10px;
+border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);resize:vertical}
+button.copy{font:inherit;font-size:14px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);cursor:pointer;margin:6px 0 14px}
+iframe.preview{border:0;max-width:100%;display:block;margin:8px 0}
+.map{display:block;width:100%;height:auto;margin:.4em 0 .8em;border:1px solid var(--line);border-radius:var(--r);background:#dcebf7}.map .land{fill:var(--bg);stroke:var(--line);stroke-width:1}.map .cn{font:11px ui-sans-serif,system-ui,sans-serif;fill:var(--muted);text-anchor:middle}.map .nb{fill:var(--muted);stroke:var(--bg);stroke-width:1.5}.map .nl{font:bold 11px ui-sans-serif,system-ui,sans-serif;fill:var(--fg)}.map .me{fill:var(--accent);stroke:var(--bg);stroke-width:2}@media (prefers-color-scheme:dark){.map{background:#0b2236}}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 16px;
+padding-bottom:12px;border-bottom:1px solid var(--line)}
+.top .brand{margin:0}
+nav.main{display:flex;align-items:center;gap:16px;font-size:14px}
+nav.main a,nav.main summary{color:var(--fg);text-decoration:none;font-weight:550}
+nav.main a:hover,nav.main summary:hover{color:var(--accent);text-decoration:underline}
+details.states{position:relative}
+details.states summary{cursor:pointer;list-style:none;padding-right:13px;position:relative}
+details.states summary::-webkit-details-marker{display:none}
+details.states summary::after{content:"";position:absolute;right:0;top:45%;border:4px solid transparent;
+border-top-color:currentColor}
+details.states[open] summary::after{top:15%;border-top-color:transparent;border-bottom-color:currentColor}
+details.states .menu{position:absolute;z-index:30;top:calc(100% + 8px);left:-10px;min-width:150px;
+background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 0;
+box-shadow:0 8px 24px rgba(0,0,0,.12)}
+details.states .menu a{display:block;padding:8px 14px;font-weight:500}
+details.states .menu a:hover{background:var(--card);text-decoration:none}
+details.states .menu a.all{border-top:1px solid var(--line);margin-top:4px;padding-top:9px;
+color:var(--muted);font-size:13px}
+form.find{position:relative;flex:1 1 220px;max-width:280px;margin-left:auto}
+form.find input{width:100%;font:inherit;font-size:14px;padding:7px 10px;color:var(--fg);
+background:var(--card);border:1px solid var(--line);border-radius:8px}
+form.find input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.results{position:absolute;z-index:20;top:calc(100% + 4px);left:0;right:0;max-height:340px;
+overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;
+box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.results a{display:block;padding:7px 10px;color:var(--fg);text-decoration:none;font-size:14px}
+.results a small{display:block;color:var(--muted);font-size:12px}
+.results a.on,.results a:hover{background:var(--card)}
+.results p{margin:0;padding:8px 10px;font-size:13px;color:var(--muted)}
+.starbar{margin:-4px 0 10px}
+button.star{font:inherit;font-size:14px;font-weight:600;padding:5px 12px;border-radius:var(--rs);cursor:pointer;
+border:1px solid var(--accent);background:transparent;color:var(--accent)}
+button.star[aria-pressed="true"]{background:var(--accent);color:#fff}
+.starbar a{font-size:13px;margin-left:10px}
+.fnav{font-size:13px}
+.fnav a{margin-right:12px}
+nav.jump{margin:12px 0 4px;line-height:2.2}
+nav.jump a{white-space:nowrap}
+ul.cols{columns:2;column-gap:28px;padding-left:18px;margin:.4em 0}
+ul.cols li{break-inside:avoid;margin:0 0 4px}
+@media (max-width:560px){form.find{max-width:none;flex-basis:100%;order:3}
+nav.main{gap:12px}ul.cols{columns:1}}
+
+.multi{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin:12px 0 6px}
+.panel h3{font-size:14px;margin:0;line-height:1.35}
+.panel p{margin:0 0 2px;font-size:12.5px;color:var(--muted)}
+.panel svg{width:100%;height:auto;display:block;overflow:visible}
+.wash{fill:var(--accent);opacity:.12}
+.alertband{fill:var(--muted);opacity:.12}
+.peak{fill:var(--accent);stroke:var(--bg);stroke-width:2}
+.panel{position:relative}
+.hov{cursor:crosshair;touch-action:pan-y}
+.xh{stroke:var(--muted);stroke-width:1}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);
+border-radius:6px;padding:4px 7px;font-size:12px;line-height:1.35;white-space:nowrap;
+box-shadow:0 4px 12px rgba(0,0,0,.12);z-index:5}
+.stem{stroke:var(--line);stroke-width:1.5}
+.hollow{fill:var(--bg);stroke:var(--accent);stroke-width:2}
+.feature{border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px;margin:18px 0}
+.feature h2{border:0;margin:0 0 .2em;padding:0}
+@media (max-width:560px){.multi{grid-template-columns:1fr}}
+
+.regions{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:6px 0 4px}
+.regions a{display:block;border:1px solid var(--line);border-radius:8px;padding:8px 10px;
+text-decoration:none;color:var(--fg);font-weight:550;font-size:14px;line-height:1.3}
+.regions a:hover{border-color:var(--accent)}
+.regions small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:2px}
+h3.state{margin:1.1em 0 .1em;font-size:15px}
+h3.state a{color:var(--fg)}
+@media (max-width:760px){.regions{grid-template-columns:1fr 1fr}}
+.regions{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.regions a{padding:10px 12px;border-radius:var(--r);background:var(--card);transition:border-color .15s}
+.regions a.warm{border-color:var(--alert);box-shadow:inset 3px 0 0 var(--alert)}
+.regions a.hot{border-color:var(--over);box-shadow:inset 3px 0 0 var(--over)}
+.flag{display:block;margin-top:6px;font-size:11.5px;font-weight:600;line-height:1.3;color:var(--fg)}
+.flag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 6px 1px 0;
+vertical-align:middle}
+.flag.al::before{background:var(--alert)}.flag.fl::before{background:var(--over)}
+.flag.ok{font-weight:400;color:var(--muted)}.flag.ok::before{background:var(--line)}
+@media (max-width:560px){.regions{grid-template-columns:1fr 1fr}}
+
+.now{position:relative}
+.now:has(> .meter){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:22px}
+.now:has(> .meter) > :not(.meter){grid-column:1}
+.now > .meter{grid-column:2;grid-row:1 / span 12;align-self:start}
+.meter svg{display:block;width:230px;height:auto}
+.meter text{font:12px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:var(--fg)}
+.meter .mlab{font-weight:600}
+.meter .mval{fill:var(--muted)}
+.meter .tube{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.meter .water{fill:var(--accent);opacity:.85}
+.meter .ptr{fill:var(--fg)}
+.meter .rec{stroke:var(--fg);stroke-width:1.5;stroke-dasharray:4 3}
+.meter .lead{fill:none;stroke:var(--muted);stroke-width:1;opacity:.7}
+.s-action{fill:#e0b000;stroke:#e0b000}.s-minor{fill:#f08c00;stroke:#f08c00}
+.s-moderate{fill:#e03131;stroke:#e03131}.s-major{fill:#9c36b5;stroke:#9c36b5}
+.s-bank{fill:#e03131;stroke:#e03131}
+@media (max-width:640px){.now:has(> .meter){column-gap:12px}
+.meter svg{width:170px}}
+@media (max-width:400px){.now:has(> .meter){display:block}
+.now > .meter{margin-top:14px}.meter svg{width:230px}}
+
+figure.vc{margin:12px 0 8px;padding:0 0 26px 48px;position:relative}
+.vc .pa{position:relative;height:var(--h,250px)}
+.vc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.vc svg *{vector-effect:non-scaling-stroke}
+.vc .yl,.vc .xl,.vc .rl,.vc .pl{position:absolute;font-size:12px;line-height:1;white-space:nowrap;
+color:var(--muted);font-variant-numeric:tabular-nums;pointer-events:none}
+.vc .yl{right:calc(100% + 7px);transform:translateY(-50%)}
+.vc .xl{top:calc(100% + 8px);transform:translateX(-50%)}
+.vc .rl{right:4px;transform:translateY(-100%);margin-top:-3px;color:var(--fg);font-weight:600;
+font-size:11.5px;background:color-mix(in srgb,var(--bg) 82%,transparent);padding:1px 4px;border-radius:3px}
+.vc .rl i{display:inline-block;width:10px;height:3px;margin:0 5px 2px 0;border-radius:2px;
+vertical-align:middle}
+.vc .pl{transform:translate(-50%,-140%);color:var(--fg);font-weight:600}
+.vc .vxh{position:absolute;top:0;bottom:0;width:1px;background:var(--muted);pointer-events:none}
+.vc .vdot{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;
+background:var(--accent);box-shadow:0 0 0 2px var(--bg);pointer-events:none}
+.vc .vtip{position:absolute;z-index:6;pointer-events:none;background:var(--bg);color:var(--fg);
+border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px;line-height:1.35;
+white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.vc[data-tips] .pa{cursor:crosshair;touch-action:pan-y}
+.vc .g{stroke:var(--line);stroke-width:1}
+.vc .tr{fill:none;stroke:var(--accent);stroke-width:2.25;stroke-linejoin:round}
+.vc .bd{fill:var(--accent);opacity:.1}
+.vc .br{fill:var(--accent);opacity:.8}
+.vc .rn{fill:#0891b2;opacity:.75}
+.vc .rf{stroke-width:1.5;stroke-dasharray:6 4}
+.vc .st{stroke:var(--line);stroke-width:1.5}
+.vc .dt{stroke:var(--accent);stroke-width:9;stroke-linecap:round}
+.vc .dh{stroke:var(--accent);stroke-width:9;stroke-linecap:round}
+.vc .dh2{stroke:var(--bg);stroke-width:4.5;stroke-linecap:round}
+.vc .dg{stroke:var(--muted);stroke-width:9;stroke-linecap:round;opacity:.4}
+.vc .dg2{stroke:var(--bg);stroke-width:4.5;stroke-linecap:round}
+@media (max-width:560px){figure.vc{padding-left:40px}.vc .pa{height:var(--hm,200px)}
+.vc .yl,.vc .xl{font-size:11px}.vc .xl.alt{display:none}}
+
+nav.jump{position:sticky;top:0;z-index:15;display:flex;gap:6px;overflow-x:auto;
+scrollbar-width:none;margin:16px -18px 4px;padding:8px 18px;background:var(--bg);
+border-bottom:1px solid var(--line);line-height:1.3}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;margin:0;padding:5px 12px;border:1px solid var(--line);border-radius:999px;
+color:var(--fg);text-decoration:none;font-size:13px;font-weight:550}
+nav.jump a:hover{border-color:var(--accent)}
+nav.jump a.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+h2[id]{scroll-margin-top:58px}
+
+@media (max-width:560px){
+table.stack{min-width:0;width:100%}
+table.stack thead{display:none}
+table.stack,table.stack tbody,table.stack td{display:block}
+table.stack tr{display:flex;flex-wrap:wrap;gap:3px 16px;padding:9px 2px;
+border-bottom:1px solid var(--line)}
+table.stack td{padding:0;border:0;text-align:left;white-space:normal;font-size:14px}
+table.stack td:first-child{flex-basis:100%;font-size:15px;font-weight:600;margin-bottom:1px}
+table.stack td[data-label]::before{content:attr(data-label);margin-right:5px;font-size:11px;
+font-weight:500;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+table.stack td:first-child::before{display:none}
+.scroll:has(> table.stack){overflow-x:visible}
+}
+
+.trend{display:flex;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;padding:0}
+.trend span{display:inline-block;font-size:13.5px;font-weight:600;padding:3px 10px;border-radius:999px;
+background:var(--bg);border:1px solid var(--line)}
+.trend span.over{border-color:var(--over)}
+.trend span.over::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;
+background:var(--over);margin:0 6px 1px 0;vertical-align:middle}
+.lead-b h2{margin-top:1.4em}
+@media (min-width:1000px){
+.lead2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+.lead-a .meter svg{width:180px}
+.lead-a .now:has(> .meter){column-gap:16px}
+.lead-a .now dl{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:8px 12px}
+.lead-a .now dt{font-size:11px;letter-spacing:.03em}
+.lead-b h2{margin-top:0;padding-top:0;border-top:0;font-size:16px}
+.lead-b figure.vc{margin-top:6px}
+}
+.grp{margin-top:2.4em}
+.grp-h{margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+color:var(--muted);padding:8px 0 0;border-top:3px solid var(--line)}
+.grp > h2:first-of-type,.grp > .grp-h + h2{margin-top:.5em;border-top:0;padding-top:.2em}
+details.more{margin:1.6em 0 0;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+details.more > summary{cursor:pointer;list-style:none;padding:11px 14px;font-weight:600;font-size:14.5px;
+color:var(--accent)}
+details.more > summary::-webkit-details-marker{display:none}
+details.more > summary::before{content:"+";display:inline-block;width:1.1em;font-weight:700}
+details.more[open] > summary::before{content:"\2212"}
+details.more > summary small{display:block;margin:2px 0 0 1.1em;font-weight:400;font-size:12.5px;
+color:var(--muted)}
+details.more[open] > summary small{display:none}
+details.more > .in{padding:0 14px 14px;background:var(--bg);border-radius:0 0 var(--r) var(--r)}
+details.more > .in > h2:first-child{margin-top:.6em}
+
+.smap{margin:14px 0 6px;max-width:860px}
+.smap svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;
+background:#dcebf7;border-radius:var(--r)}
+.smap .land{fill:var(--bg);stroke:var(--line);stroke-width:1}
+.smap .cn{font:11px ui-sans-serif,system-ui,sans-serif;fill:var(--muted);text-anchor:middle}
+.smap circle{stroke:var(--bg);stroke-width:1.5}
+.smap circle.none{fill:var(--bg);stroke:var(--muted);stroke-width:1.5}
+.smap circle.over{fill:var(--over)}.smap circle.near{fill:var(--near)}.smap circle.below{fill:var(--below)}
+.smap a:hover circle,.smap a:focus circle{stroke:var(--fg);stroke-width:2.5}
+.smap ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;padding:0;margin:8px 0 0;font-size:13px}
+.smap li i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 6px 1px 0;
+vertical-align:middle;border:1.5px solid transparent}
+.smap li i.none{border-color:var(--muted)}
+.smap p{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
+@media (prefers-color-scheme:dark){.smap svg{background:#0b2236}}
+button.allrows{font:inherit;font-size:14px;font-weight:600;margin:8px 0 0;padding:6px 14px;
+border-radius:var(--rs);border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+
+.brief{margin:1.4em 0 0}
+.brief h2{margin-top:0;padding-top:0;border-top:0;font-size:17px}
+.brief p{margin:.4em 0 0;max-width:72ch}
+</style><script type="application/ld+json">[{"@context":"https://schema.org","@type":"CollectionPage","name":"Greens Bayou Watershed Water Levels \u2013 13 Gauges","url":"https://gulfcoastgauges.com/harris-county/watershed/greens-bayou.html","description":"Current readings from all 13 Harris County Flood Warning System stream gauges in the Greens Bayou watershed, with distance to top of bank and 7-day history for each.","mainEntity":{"@type":"ItemList","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"name":"Garners Bayou at Beltway 8","url":"https://gulfcoastgauges.com/harris-county/garners-bayou-at-beltway-8.html"},{"@type":"ListItem","position":2,"name":"Garners Bayou at Rankin Road","url":"https://gulfcoastgauges.com/harris-county/garners-bayou-at-rankin-road.html"},{"@type":"ListItem","position":3,"name":"Greens Bayou at Bammel N Houston Road","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-bammel-n-houston-road.html"},{"@type":"ListItem","position":4,"name":"Greens Bayou at Beltway 8","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-beltway-8.html"},{"@type":"ListItem","position":5,"name":"Greens Bayou at Cutten Road","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-cutten-road.html"},{"@type":"ListItem","position":6,"name":"Greens Bayou at Knobcrest Drive","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-knobcrest-drive.html"},{"@type":"ListItem","position":7,"name":"Greens Bayou at Ley Road","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-ley-road.html"},{"@type":"ListItem","position":8,"name":"Greens Bayou at Mount Houston Parkway","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-mount-houston-parkway.html"},{"@type":"ListItem","position":9,"name":"Greens Bayou at Normandy Street","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-normandy-street.html"},{"@type":"ListItem","position":10,"name":"Greens Bayou at Tidwell Road","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-tidwell-road.html"},{"@type":"ListItem","position":11,"name":"Greens Bayou at US 59","url":"https://gulfcoastgauges.com/harris-county/greens-bayou-at-us-59.html"},{"@type":"ListItem","position":12,"name":"North Fork Greens Bayou at Ella","url":"https://gulfcoastgauges.com/harris-county/north-fork-greens-bayou-at-ella.html"},{"@type":"ListItem","position":13,"name":"P138 at Aldine Westfield Road","url":"https://gulfcoastgauges.com/harris-county/p138-at-aldine-westfield-road.html"}]}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Gulf Coast Gauges","item":"https://gulfcoastgauges.com/"},{"@type":"ListItem","position":2,"name":"Texas coast","item":"https://gulfcoastgauges.com/texas-coast/"},{"@type":"ListItem","position":3,"name":"Houston\u2013Galveston","item":"https://gulfcoastgauges.com/texas-coast/houston-galveston/"},{"@type":"ListItem","position":4,"name":"Greens Bayou watershed"}]}]</script><script src="/assets/find.js" defer></script></head><body><div class="wrap"><header class="top"><a class="brand" href="/"><picture><source srcset="/assets/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="/assets/logo.png" width="192" height="30" alt="Gulf Coast Gauges"></picture></a><nav class="main" aria-label="Sections"><a href="/texas-coast/houston-galveston/">Houston</a><details class="states"><summary>States</summary><div class="menu"><a href="/texas-coast/">Texas</a><a href="/louisiana/">Louisiana</a><a href="/mississippi/">Mississippi</a><a href="/alabama/">Alabama</a><a href="/florida/">Florida</a><a href="/" class="all">All regions</a></div></details><a href="/tides/">Tides</a><a href="/storms/">Storms</a><a href="/alerts/">Alerts</a></nav><form class="find" action="/gauges/" role="search"><input type="search" name="q" placeholder="Find a gauge, creek or road" aria-label="Find a gauge" autocomplete="off" spellcheck="false"><div class="results" role="listbox" hidden></div></form></header>
+<nav class="crumb"><a href="https://gulfcoastgauges.com/">Gulf Coast Gauges</a> &rsaquo; <a href="https://gulfcoastgauges.com/texas-coast/">Texas coast</a> &rsaquo; <a href="https://gulfcoastgauges.com/texas-coast/houston-galveston/">Houston–Galveston</a> &rsaquo; Greens Bayou watershed</nav>
+<h1>Greens Bayou watershed water levels</h1>
+<p class="sub">13 Harris County Flood Warning System gauges on 4 streams &middot; readings as published</p>
+<p class="muted feedlink"><a href="/feeds/watershed/greens-bayou.xml">RSS feed</a> for the Greens Bayou watershed: a new item when a gauge goes over its flood reference (top of bank, a flood stage), and NWS flood alerts. <a href="/feeds/">All feeds</a></p>
+<p>When this page was generated (Dec 11, 2026 at 8:35 PM CST), the gauge in this watershed with the least distance to its top of bank was <a href="/harris-county/p138-at-aldine-westfield-road.html">P138 at Aldine Westfield Road</a>, at 9.1 ft below top of bank.</p>
+<div class="note">No NWS alert for Harris County as of Dec 11, 2026 at 8:35 PM CST. <a href="https://alerts.weather.gov/" rel="nofollow noopener">Current alerts</a>.</div>
+<figure class="smap"><svg viewBox="0 0 720 460" role="img" aria-label="Map of Greens Bayou watershed gauges by their latest reading against their flood reference"><path class="land" d="M645.7,399.1L650.9,412.5L657.4,414.0L661.5,410.8L658.6,395.7L652.4,394.4L645.7,399.1ZM643.4,221.4L646.9,235.4L668.9,251.3L678.2,264.3L697.3,270.8L686.9,291.6L694.1,321.6L674.8,356.4L681.7,381.6L692.4,381.3L680.8,401.8L688.1,415.2L709.1,412.6L724.3,404.0L740.3,361.1L766.3,330.8L823.7,300.5L837.0,308.5L836.3,317.8L860.3,333.7L857.0,354.3L859.3,387.9L847.3,443.5L826.8,478.8L811.5,497.0L799.7,509.4L785.2,509.4L792.4,524.2L809.7,529.8L914.2,503.3L958.6,486.1L968.1,488.8L985.5,512.6L991.6,514.0L1001.5,512.1L1005.0,505.4L1020.8,499.2L1023.0,502.0L1065.9,488.6L1068.1,468.0L1096.4,467.5L1097.1,502.5L1109.5,496.9L1106.6,218.7L643.4,221.4Z"/><path class="land" d="M-179.4,463.7L-157.6,475.0L-157.9,492.0L-146.5,497.5L-144.3,516.3L-154.3,516.6L-153.6,540.5L-140.4,541.6L-129.9,549.1L-139.7,557.4L-157.7,557.8L-157.6,573.7L-140.5,597.4L-125.7,604.7L-107.4,607.6L-93.6,626.8L-89.8,650.8L-75.9,658.3L-66.1,672.2L-78.7,683.6L-75.8,692.0L-56.1,697.2L-34.9,709.4L-37.2,722.9L-23.1,751.5L-0.2,754.3L36.9,715.4L47.2,725.5L74.5,702.8L143.4,730.1L164.2,728.2L163.1,714.5L181.0,696.2L190.7,698.7L199.6,686.2L196.8,679.5L203.1,675.4L200.9,663.9L208.2,645.4L222.8,640.7L216.6,614.9L220.6,603.7L285.9,603.0L314.4,482.0L261.9,453.6L179.8,409.8L16.0,303.5L-76.8,344.4L-92.0,344.7L-91.7,354.9L-137.6,355.5L-137.4,364.4L-121.9,362.4L-116.7,372.0L-127.7,379.7L-125.7,396.5L-137.2,389.3L-155.8,394.9L-157.9,400.0L-145.9,408.7L-138.4,401.5L-129.5,403.9L-137.9,415.2L-126.3,426.1L-125.5,441.9L-131.8,462.6L-179.4,463.7Z"/><path class="land" d="M-74.0,-10.2L-84.1,-17.8L-55.0,67.4L16.0,303.5L87.0,350.0L179.8,409.8L314.4,482.0L337.4,480.8L350.1,475.2L372.3,477.6L382.8,466.1L431.8,469.8L436.3,473.8L440.9,504.6L452.8,498.2L468.9,503.0L480.3,496.7L486.1,499.8L482.8,501.7L483.1,514.8L491.2,530.8L505.2,540.1L510.3,553.0L538.3,541.8L551.3,542.0L553.6,532.5L556.8,535.2L558.1,520.7L570.5,521.4L571.5,510.3L581.9,500.4L612.5,508.5L621.2,490.4L641.5,463.6L622.3,444.0L618.1,431.3L628.2,409.6L640.0,396.9L658.6,395.7L658.0,382.2L661.7,379.9L677.1,385.7L680.8,401.8L692.4,381.3L681.7,381.6L674.8,356.4L694.1,321.6L686.9,291.6L697.3,270.8L678.2,264.3L668.9,251.3L646.9,235.4L641.2,212.9L630.6,191.0L640.1,145.4L629.8,129.7L609.7,125.1L606.7,127.7L557.8,-21.0L433.7,94.5L418.1,96.6L398.6,94.1L399.7,83.2L366.9,56.9L357.2,55.8L351.3,48.4L338.6,51.4L325.0,42.7L314.5,23.3L292.5,32.6L267.6,29.7L257.0,-1.2L227.4,-23.7L219.4,-23.9L190.6,5.6L182.3,8.5L169.3,6.1L166.0,13.7L156.4,13.9L143.6,28.7L108.0,37.4L104.3,34.1L84.4,42.1L72.7,40.5L62.6,47.8L43.2,41.3L14.0,52.2L2.1,46.1L-19.8,17.5L-32.2,20.3L-72.2,-4.8L-74.0,-10.2Z"/><path class="land" d="M506.4,-173.4L606.7,127.7L609.7,125.1L629.8,129.7L640.1,145.4L630.6,191.0L643.4,221.4L855.7,218.5L1044.1,217.0L1042.1,25.4L929.6,26.2L828.2,-297.8L741.5,-300.8L746.6,-295.6L506.4,-173.4Z"/><path class="land" d="M12.8,-418.0L31.0,-181.8L32.8,45.0L43.2,41.3L62.6,47.8L72.7,40.5L84.4,42.1L104.3,34.1L108.0,37.4L143.6,28.7L156.4,13.9L166.0,13.7L169.3,6.1L182.3,8.5L190.6,5.6L219.4,-23.9L227.4,-23.7L257.0,-1.2L267.6,29.7L292.5,32.6L314.5,23.3L325.0,42.7L338.6,51.4L351.3,48.4L357.2,55.8L366.9,56.9L399.7,83.2L398.6,94.1L401.6,95.6L433.7,94.5L557.8,-21.0L506.4,-173.4L462.0,-151.6L461.3,-158.1L478.6,-175.9L454.7,-202.2L436.0,-206.4L400.5,-225.6L369.1,-285.8L360.7,-313.7L184.7,-314.0L12.8,-418.0Z"/><path class="land" d="M-246.2,20.8L-255.7,23.5L-243.3,25.9L-241.7,37.2L-232.4,29.6L-226.7,34.4L-231.0,43.7L-219.9,49.4L-212.7,61.4L-221.9,62.1L-222.1,67.0L-195.3,84.7L-197.4,99.1L-183.7,100.5L-176.1,117.9L-191.0,125.4L-184.4,141.0L-191.6,157.2L-204.6,149.3L-202.1,160.8L-192.4,160.4L-188.2,170.7L-203.6,165.8L-211.1,175.8L-197.5,194.9L-207.2,209.0L-182.0,223.6L-196.7,231.5L-188.9,247.4L-202.5,256.2L-189.5,285.4L-161.3,287.8L-144.7,297.7L-135.5,338.0L-143.1,346.7L-137.6,355.5L-91.7,354.9L-92.0,344.7L-76.8,344.4L-27.8,323.0L16.0,303.5L-55.0,67.4L-84.1,-17.8L-72.2,-4.8L-32.2,20.3L-19.8,17.5L2.1,46.1L14.0,52.2L32.8,45.0L32.1,-88.2L-173.1,-74.2L-182.6,-70.8L-185.2,-61.9L-197.8,-72.5L-208.6,-59.1L-222.8,-64.6L-231.5,-54.8L-228.2,-29.5L-232.2,-16.4L-224.8,-10.9L-228.4,1.1L-244.3,-10.4L-249.4,-6.9L-241.0,1.2L-252.9,0.8L-255.5,6.8L-246.2,20.8Z"/><path class="land" d="M-562.3,751.6L-589.0,767.0L-343.0,1010.9L-87.5,853.5L4.1,757.7L-23.1,751.5L-37.2,722.9L-34.9,709.4L-56.1,697.2L-75.8,692.0L-78.7,683.6L-66.1,672.2L-75.9,658.3L-89.8,650.8L-93.6,626.8L-107.4,607.6L-125.7,604.7L-140.5,597.4L-157.6,573.7L-157.7,557.8L-139.7,557.4L-129.9,549.1L-140.4,541.6L-153.6,540.5L-154.3,516.6L-144.3,516.3L-146.5,497.5L-157.9,492.0L-157.6,475.0L-179.4,463.7L-194.8,445.8L-218.7,448.3L-243.6,436.2L-341.9,538.4L-372.8,631.3L-562.3,751.6Z"/><text class="cn" x="396" y="257">Harris County</text><a href="/harris-county/garners-bayou-at-beltway-8.html"><title>Garners Bayou at Beltway 8: 33.68 ft, 18.9 ft below top of bank</title><circle cx="456.1" cy="179.1" r="6" class="below"/></a><a href="/harris-county/garners-bayou-at-rankin-road.html"><title>Garners Bayou at Rankin Road: 53.26 ft, 13.6 ft below top of bank</title><circle cx="427.6" cy="152.2" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-bammel-n-houston-road.html"><title>Greens Bayou at Bammel N Houston Road: 91.77 ft, 15.6 ft below top of bank</title><circle cx="259.6" cy="166.4" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-beltway-8.html"><title>Greens Bayou at Beltway 8: 45.59 ft, 23.7 ft below top of bank</title><circle cx="370.1" cy="174.8" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-cutten-road.html"><title>Greens Bayou at Cutten Road: 101.08 ft, 11.3 ft below top of bank</title><circle cx="243.7" cy="166.0" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-knobcrest-drive.html"><title>Greens Bayou at Knobcrest Drive: 65.65 ft, 19.1 ft below top of bank</title><circle cx="320.5" cy="159.8" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-ley-road.html"><title>Greens Bayou at Ley Road: 1.09 ft, 28.9 ft below top of bank</title><circle cx="456.0" cy="262.0" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-mount-houston-parkway.html"><title>Greens Bayou at Mount Houston Parkway: 18.47 ft, 27.5 ft below top of bank</title><circle cx="453.1" cy="214.9" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-normandy-street.html"><title>Greens Bayou at Normandy Street: 0.93 ft, 9.6 ft below top of bank</title><circle cx="476.3" cy="314.2" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-tidwell-road.html"><title>Greens Bayou at Tidwell Road: 2.97 ft, 30.8 ft below top of bank</title><circle cx="459.5" cy="251.0" r="6" class="below"/></a><a href="/harris-county/greens-bayou-at-us-59.html"><title>Greens Bayou at US 59: 39.04 ft, 16.0 ft below top of bank</title><circle cx="401.9" cy="192.6" r="6" class="below"/></a><a href="/harris-county/north-fork-greens-bayou-at-ella.html"><title>North Fork Greens Bayou at Ella: 77.52 ft, 16.5 ft below top of bank</title><circle cx="306.4" cy="145.8" r="6" class="below"/></a><a href="/harris-county/p138-at-aldine-westfield-road.html"><title>P138 at Aldine Westfield Road: 58.18 ft, 9.1 ft below top of bank</title><circle cx="365.5" cy="193.1" r="6" class="below"/></a></svg><ul><li>Latest reading against each gauge&rsquo;s flood reference:</li><li><i style="background:var(--below)"></i>2 ft or more below <strong>13</strong></li></ul><p>Latest readings in the last 12 hours, as of Dec 11, 2026 at 8:35 PM CST. Each gauge against its own flood reference: top of bank for county gauges, an NWS flood stage, or a coastal flood threshold for tide gauges. A reading, not a forecast. Point at or tap a dot for its gauge.</p></figure>
+<h2>Greens Bayou</h2>
+<p class="muted">Ordered by water surface elevation, highest first, which generally runs upstream to downstream.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/greens-bayou-at-cutten-road.html">Cutten Road</a></td><td class="n" data-label="Level">101.08 ft</td><td class="n" data-label="Below bank">11.3 ft</td><td class="n" data-label="7-day closest">11.2 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-bammel-n-houston-road.html">Bammel N Houston Road</a></td><td class="n" data-label="Level">91.77 ft</td><td class="n" data-label="Below bank">15.6 ft</td><td class="n" data-label="7-day closest">15.4 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-knobcrest-drive.html">Knobcrest Drive</a></td><td class="n" data-label="Level">65.65 ft</td><td class="n" data-label="Below bank">19.1 ft</td><td class="n" data-label="7-day closest">18.9 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-beltway-8.html">Beltway 8</a></td><td class="n" data-label="Level">45.59 ft</td><td class="n" data-label="Below bank">23.7 ft</td><td class="n" data-label="7-day closest">21.6 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-us-59.html">US 59</a></td><td class="n" data-label="Level">39.04 ft</td><td class="n" data-label="Below bank">16.0 ft</td><td class="n" data-label="7-day closest">13.5 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-mount-houston-parkway.html">Mount Houston Parkway</a></td><td class="n" data-label="Level">18.47 ft</td><td class="n" data-label="Below bank">27.5 ft</td><td class="n" data-label="7-day closest">24.8 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-tidwell-road.html">Tidwell Road</a></td><td class="n" data-label="Level">2.97 ft</td><td class="n" data-label="Below bank">30.8 ft</td><td class="n" data-label="7-day closest">27.2 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-ley-road.html">Ley Road</a></td><td class="n" data-label="Level">1.09 ft</td><td class="n" data-label="Below bank">28.9 ft</td><td class="n" data-label="7-day closest">26.6 ft</td><td class="nw" data-label="Updated">16 minutes ago</td></tr>
+<tr><td><a href="/harris-county/greens-bayou-at-normandy-street.html">Normandy Street</a></td><td class="n" data-label="Level">0.93 ft</td><td class="n" data-label="Below bank">9.6 ft</td><td class="n" data-label="7-day closest">8.3 ft</td><td class="nw" data-label="Updated">8 minutes ago</td></tr>
+</tbody></table></div>
+<h2>Garners Bayou</h2>
+<p class="muted">Ordered by water surface elevation, highest first, which generally runs upstream to downstream.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/garners-bayou-at-rankin-road.html">Rankin Road</a></td><td class="n" data-label="Level">53.26 ft</td><td class="n" data-label="Below bank">13.6 ft</td><td class="n" data-label="7-day closest">9.0 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/garners-bayou-at-beltway-8.html">Beltway 8</a></td><td class="n" data-label="Level">33.68 ft</td><td class="n" data-label="Below bank">18.9 ft</td><td class="n" data-label="7-day closest">15.5 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+</tbody></table></div>
+<h2>North Fork Greens Bayou</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/north-fork-greens-bayou-at-ella.html">Ella</a></td><td class="n" data-label="Level">77.52 ft</td><td class="n" data-label="Below bank">16.5 ft</td><td class="n" data-label="7-day closest">16.4 ft</td><td class="nw" data-label="Updated">3 hours ago</td></tr>
+</tbody></table></div>
+<h2>P138</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/p138-at-aldine-westfield-road.html">Aldine Westfield Road</a></td><td class="n" data-label="Level">58.18 ft</td><td class="n" data-label="Below bank">9.1 ft</td><td class="n" data-label="7-day closest">8.2 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+</tbody></table></div>
+<h2>Worst floods in this watershed</h2>
+<p>The Harris County Flood Control District lists 29 past floods across 13 of this watershed's gauges. The most widespread was <a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a>, over the top of bank at 10 of the 12 gauges that list it.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Flood</th><th>Peaks listed</th><th class="n">Gauges listing it</th><th class="n">Over top of bank</th><th>Most rain, 3 days to the peak</th></tr></thead><tbody>
+<tr><td><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="nw" data-label="Peaks listed">Aug 27, 2017</td><td class="n" data-label="Gauges listing it">12</td><td class="n" data-label="Over top of bank">10</td><td data-label="Most rain, 3 days to the peak">28.88 in at <a href="/harris-county/greens-bayou-at-us-59.html">US 59</a></td></tr>
+<tr><td><a href="/floods/tropical-storm-allison-2001.html">Tropical Storm Allison (2001)</a></td><td class="nw" data-label="Peaks listed">Jun 5&ndash;9, 2001</td><td class="n" data-label="Gauges listing it">10</td><td class="n" data-label="Over top of bank">10</td><td data-label="Most rain, 3 days to the peak">28.91 in at <a href="/harris-county/greens-bayou-at-mount-houston-parkway.html">Mount Houston Parkway</a></td></tr>
+<tr><td><a href="/floods/tropical-storm-imelda-2019.html">Tropical Storm Imelda (2019)</a></td><td class="nw" data-label="Peaks listed">Sep 19, 2019</td><td class="n" data-label="Gauges listing it">13</td><td class="n" data-label="Over top of bank">7</td><td data-label="Most rain, 3 days to the peak">16.40 in at <a href="/harris-county/greens-bayou-at-ley-road.html">Ley Road</a></td></tr>
+<tr><td><a href="/floods/october-2002-flood.html">October 2002 Flood</a></td><td class="nw" data-label="Peaks listed">Oct 29, 2002</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">7</td><td data-label="Most rain, 3 days to the peak">7.96 in at <a href="/harris-county/greens-bayou-at-bammel-n-houston-road.html">Bammel N Houston Road</a></td></tr>
+<tr><td><a href="/floods/hurricane-ike-2008.html">Hurricane Ike (2008)</a></td><td class="nw" data-label="Peaks listed">Sep 13&ndash;16, 2008</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">6</td><td data-label="Most rain, 3 days to the peak">8.85 in at <a href="/harris-county/greens-bayou-at-tidwell-road.html">Tidwell Road</a></td></tr>
+<tr><td><a href="/floods/march-1992-flood.html">March 1992 Flood</a></td><td class="nw" data-label="Peaks listed">Mar 4, 1992</td><td class="n" data-label="Gauges listing it">7</td><td class="n" data-label="Over top of bank">5</td><td data-label="Most rain, 3 days to the peak">7.92 in at <a href="/harris-county/garners-bayou-at-beltway-8.html">Beltway 8</a></td></tr>
+<tr><td>Allison #1</td><td class="nw" data-label="Peaks listed">Jun 26, 1989</td><td class="n" data-label="Gauges listing it">6</td><td class="n" data-label="Over top of bank">5</td><td data-label="Most rain, 3 days to the peak">14.84 in at <a href="/harris-county/greens-bayou-at-normandy-street.html">Normandy Street</a></td></tr>
+<tr><td><a href="/floods/october-1994-flood.html">October 1994 Flood</a></td><td class="nw" data-label="Peaks listed">Oct 18, 1994</td><td class="n" data-label="Gauges listing it">6</td><td class="n" data-label="Over top of bank">5</td><td data-label="Most rain, 3 days to the peak">17.36 in at <a href="/harris-county/greens-bayou-at-mount-houston-parkway.html">Mount Houston Parkway</a></td></tr>
+<tr><td><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="nw" data-label="Peaks listed">Apr 18, 2016</td><td class="n" data-label="Gauges listing it">12</td><td class="n" data-label="Over top of bank">4</td><td data-label="Most rain, 3 days to the peak">12.04 in at <a href="/harris-county/greens-bayou-at-bammel-n-houston-road.html">Bammel N Houston Road</a></td></tr>
+<tr><td><a href="/floods/november-2003-flood.html">November 2003 Flood</a></td><td class="nw" data-label="Peaks listed">Nov 17, 2003</td><td class="n" data-label="Gauges listing it">9</td><td class="n" data-label="Over top of bank">4</td><td data-label="Most rain, 3 days to the peak">9.16 in at <a href="/harris-county/greens-bayou-at-mount-houston-parkway.html">Mount Houston Parkway</a></td></tr>
+</tbody></table></div>
+<p class="cap">From the past floods the county lists on each gauge's own page, grouped into one storm when the peaks are within 5 days of each other, and ranked by how many gauges went over the top of bank (today's top of bank; the oldest peaks were surveyed before decades of land subsidence). The top 10 of 29 are shown. It is the county's list of notable floods, not every high reading, and not every gauge goes back as far. Rain is the most the county's rain gauge at any of these gauges recorded on its peak day and the two days before it; a dash means none of them recorded rain then, which during a flood means they weren't reporting. A linked flood has its own page with every gauge's peak.</p>
+<h2>USGS gauges in this watershed</h2><ul>
+<li><a href="/usgs/garners-bayou-near-humble.html">Garners Bayou near Humble</a>: 33.69 ft gage height</li>
+<li><a href="/usgs/greens-bayou-at-cutten-rd-near-houston.html">Greens Bayou at Cutten Rd near Houston</a>: 101.09 ft gage height</li>
+<li><a href="/usgs/greens-bayou-at-ley-rd-houston.html">Greens Bayou at Ley Rd, Houston</a>: 0.89 ft gage height</li>
+<li><a href="/usgs/greens-bayou-near-houston.html">Greens Bayou near Houston</a>: 39.05 ft gage height, 16.0 ft below minor flood stage</li>
+<li><a href="/usgs/greens-bayou-near-us-highway-75-near-houston.html">Greens Bayou near US Highway 75 near Houston</a>: 65.65 ft gage height, 19.1 ft below minor flood stage</li>
+</ul>
+<h2>Historic floods at this watershed's USGS gauges</h2>
+<p>Of the historic floods on this site, <a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a> was the highest at 2 of the 5 USGS gauges here that recorded two or more of them; Tropical Storm Allison (2001) at 1, Hurricane Harvey (2017) at 1, Tropical Storm Imelda (2019) at 1.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Gauge</th><th>Highest flood</th><th class="n">Peak</th><th>Next highest</th><th class="n">Peak</th></tr></thead><tbody>
+<tr><td><a href="/usgs/garners-bayou-near-humble.html">Garners Bayou near Humble</a></td><td data-label="Highest flood"><a href="/floods/tropical-storm-allison-2001.html">Tropical Storm Allison (2001)</a></td><td class="n" data-label="Peak">59.41 ft</td><td data-label="Next highest"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">57.92 ft</td></tr>
+<tr><td><a href="/usgs/greens-bayou-at-cutten-rd-near-houston.html">Greens Bayou at Cutten Rd near Houston</a></td><td data-label="Highest flood"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">112.43 ft</td><td data-label="Next highest"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">111.84 ft</td></tr>
+<tr><td><a href="/usgs/greens-bayou-at-ley-rd-houston.html">Greens Bayou at Ley Rd, Houston</a></td><td data-label="Highest flood"><a href="/floods/tropical-storm-imelda-2019.html">Tropical Storm Imelda (2019)</a></td><td class="n" data-label="Peak">33.61 ft</td><td data-label="Next highest"><a href="/floods/hurricane-beryl-2024.html">Hurricane Beryl (2024)</a></td><td class="n" data-label="Peak">29.83 ft</td></tr>
+<tr><td><a href="/usgs/greens-bayou-near-houston.html">Greens Bayou near Houston</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">62.88 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">59.53 ft</td></tr>
+<tr><td><a href="/usgs/greens-bayou-near-us-highway-75-near-houston.html">Greens Bayou near US Highway 75 near Houston</a></td><td data-label="Highest flood"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">86.16 ft</td><td data-label="Next highest"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">85.84 ft</td></tr>
+</tbody></table></div>
+<p class="muted">Gage height above each gauge's own datum, so peaks compare between floods at one gauge, not between gauges. Only floods measured on the gauge's current datum are counted.</p>
+<h2>Fastest rises at this watershed's USGS gauges</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Gauge</th><th class="n">Within 6 hours</th><th>Date</th><th class="n">Within 24 hours</th><th>Date</th></tr></thead><tbody>
+<tr><td><a href="/usgs/greens-bayou-at-ley-rd-houston.html">Greens Bayou at Ley Rd, Houston</a></td><td class="n" data-label="Within 6 hours">23.07 ft</td><td class="nw" data-label="Date">Sep 19, 2019</td><td class="n" data-label="Within 24 hours">26.34 ft</td><td class="nw" data-label="Date">Dec 8, 2018</td></tr>
+<tr><td><a href="/usgs/greens-bayou-near-us-highway-75-near-houston.html">Greens Bayou near US Highway 75 near Houston</a></td><td class="n" data-label="Within 6 hours">19.99 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">20.34 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/greens-bayou-near-houston.html">Greens Bayou near Houston</a></td><td class="n" data-label="Within 6 hours">18.86 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">20.59 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/garners-bayou-near-humble.html">Garners Bayou near Humble</a></td><td class="n" data-label="Within 6 hours">18.06 ft</td><td class="nw" data-label="Date">May 26, 2015</td><td class="n" data-label="Within 24 hours">19.53 ft</td><td class="nw" data-label="Date">Aug 27, 2017</td></tr>
+<tr><td><a href="/usgs/greens-bayou-at-cutten-rd-near-houston.html">Greens Bayou at Cutten Rd near Houston</a></td><td class="n" data-label="Within 6 hours">11.41 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">12.17 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+</tbody></table></div>
+<p class="muted">The largest rise within 6 and within 24 hours in each gauge's USGS 15-minute record (since 2007 at the oldest); each gauge page lists more, and how they were found.</p>
+<h2>How to read these numbers</h2>
+<p><strong>Level</strong> is the water surface elevation above mean sea level, not a depth, so it is only comparable between readings at the same gauge. <strong>Below bank</strong> is the distance between that elevation and the top of the channel at that crossing, using the reference Harris County publishes with each reading. <strong>Closest in 7 days</strong> is the smallest that distance has been, from hourly averages over the last week. Each gauge page has the full history.</p>
+<footer>
+<p class="fnav"><a href="/">Home</a> <a href="/texas-coast/houston-galveston/">Houston</a> <a href="/texas-coast/">Texas</a> <a href="/louisiana/">Louisiana</a> <a href="/mississippi/">Mississippi</a> <a href="/alabama/">Alabama</a> <a href="/florida/">Florida</a> <a href="/storms/">Storms</a> <a href="/tides/">Tide gauges</a> <a href="/near-me/">Gauges near me</a> <a href="/rising/">Rising now</a> <a href="/my-gauges/">My gauges</a> <a href="/gauges/">All gauges</a> <a href="/army-corps/">Army Corps gauges</a> <a href="/lakes/">Lakes</a> <a href="/alerts/">Active alerts</a> <a href="/rainfall/">Houston rainfall</a> <a href="/rainfall/gulf-coast/">Gulf Coast rainfall</a> <a href="/water-temperature/">Water temperature</a> <a href="/floods/">Historic floods</a> <a href="/usgs/">USGS gauges</a> <a href="/feeds/">RSS feeds</a> <a href="/embed/">Embed a gauge</a> <a href="/about/">How this site works</a> Contact: <a class="mail" href="/about/#contact" data-u="contact" data-d="gulfcoastgauges.com">contact [at] gulfcoastgauges.com</a></p>
+<p><strong>Source.</strong> Stage readings are republished from the <a href="https://www.harriscountyfws.org/" rel="nofollow noopener">Harris County Flood Warning System</a>. Flood watches, advisories and warnings are issued by <a href="https://www.weather.gov/hgx/" rel="nofollow noopener">NWS Houston/Galveston</a>. This site is not affiliated with either agency.</p>
+<p><strong>No guidance, no forecast.</strong> This page reports measurements and official alert text only. It does not predict water levels, assess whether any road, property or route is passable, or advise any action. For decisions about safety, use <a href="https://www.weather.gov/hgx/" rel="nofollow noopener">official sources</a> and local emergency management.</p>
+<p><strong>Accuracy.</strong> HCFCD makes no representations, guarantees or warranties as to the availability, accuracy, completeness, currency or suitability of Flood Warning System data, and disclaims liability for actions taken or not taken based on it. Gauges can fail, report late, or report in error. Nothing here is verified independently.</p>
+<p>Readings recorded continuously since Sep 11, 2026 at 11:13 AM CDT. 404,103 readings from 349 sensors stored to date.</p>
+</footer></div></body></html>

@@ -1,0 +1,362 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cypress Creek Watershed Water Levels – 14 Gauges</title><meta name="description" content="Current readings from all 14 Harris County Flood Warning System stream gauges in the Cypress Creek watershed, with distance to top of bank and 7-day history for each."><link rel="canonical" href="https://gulfcoastgauges.com/harris-county/watershed/cypress-creek.html"><meta property="og:title" content="Cypress Creek Watershed Water Levels – 14 Gauges"><meta property="og:description" content="Current readings from all 14 Harris County Flood Warning System stream gauges in the Cypress Creek watershed, with distance to top of bank and 7-day history for each."><meta property="og:type" content="website"><meta property="og:url" content="https://gulfcoastgauges.com/harris-county/watershed/cypress-creek.html"><meta property="og:site_name" content="Gulf Coast Gauges"><meta property="og:image" content="https://gulfcoastgauges.com/og/watershed-cypress-creek.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://gulfcoastgauges.com/og/watershed-cypress-creek.png"><meta name="built" content="2026-12-12T02:35:03.667819+00:00"><link rel="alternate" type="application/rss+xml" title="Gulf Coast Gauges: Cypress Creek watershed" href="https://gulfcoastgauges.com/feeds/watershed/cypress-creek.xml"><link rel="icon" href="/assets/favicon.ico" sizes="any"><link rel="icon" href="/assets/favicon-32.png" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><style>
+:root{--bg:#fff;--fg:#14181f;--muted:#5b6472;--line:#e3e7ee;--accent:#1d4ed8;--warn:#b45309;
+--card:#f7f9fc;--over:#e03131;--near:#f08c00;--below:#3b6fd8;--alert:#e0b000;--r:10px;--rs:8px}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e8edf5;--muted:#9aa6b5;
+--line:#232b36;--accent:#7aa2ff;--card:#141b24;--over:#ff6b6b;--near:#ffa94d;--below:#74a0ff;
+--alert:#fcc419}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,
+-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 18px 56px}
+.wrap>p,.wrap>ul,.wrap>ol,.wrap>h3,.wrap>.note,.wrap>details,.wrap>blockquote{max-width:780px}
+a{color:var(--accent);text-underline-offset:2px;text-decoration-thickness:1px}
+td a,th a,nav a,.fnav a,nav.crumb a,footer a,.regions a,h3.state a,.results a,.rn-tile,.smap a{text-decoration:none}
+td a:hover,nav a:hover,.fnav a:hover,nav.crumb a:hover,footer a:hover,h3.state a:hover{text-decoration:underline}
+nav.jump a:hover{text-decoration:none}
+table.stack{width:100%}
+nav.crumb{font-size:13px;color:var(--muted);margin-bottom:14px}
+h1{font-size:27px;line-height:1.25;margin:.2em 0 .1em}
+h2{font-size:19px;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 18px}
+.now{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.big{font-size:38px;font-weight:650;letter-spacing:-.02em;line-height:1.1}
+.now dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin:14px 0 0}
+.now dt{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.now dd{margin:2px 0 0;font-size:16px;font-weight:550}
+table{border-collapse:collapse;width:auto;min-width:min(100%,780px);font-size:14px;margin-top:8px}
+tbody tr:hover{background:var(--card)}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.chart{width:100%;height:auto;display:block;margin:10px 0 4px}
+.grid{stroke:var(--line);stroke-width:1}
+.trace{fill:none;stroke:var(--accent);stroke-width:2}
+.bar{fill:var(--accent);opacity:.75}
+.band{fill:var(--accent);opacity:.1}
+.rain{fill:#0891b2;opacity:.7}
+.bank{stroke:var(--warn);stroke-width:1.5;stroke-dasharray:5 4}
+.banklab,.ylab,.xlab{font-size:10px;fill:var(--muted)}
+.banklab{fill:var(--warn)}
+.muted{color:var(--muted)}
+.note{background:var(--card);border-left:3px solid var(--warn);padding:12px 14px;
+border-radius:0 var(--r) var(--r) 0;font-size:14px}
+footer{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--line);font-size:13px;
+color:var(--muted)}
+footer p{margin:.5em 0}
+h3{font-size:16px;margin:1.6em 0 .2em}
+td.n,td.nw{white-space:nowrap}
+@media (max-width:560px){table{font-size:13px}th,td{padding:6px 5px}}
+.brand{display:inline-block;margin:0 0 14px}.brand img{display:block;height:30px;width:auto}
+.hero{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:10px;margin:14px 0 18px}
+.cap{font-size:13px;color:var(--muted);margin:0 0 1em}
+
+textarea.snip{width:100%;font:12px/1.5 ui-monospace,Consolas,monospace;padding:10px;
+border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);resize:vertical}
+button.copy{font:inherit;font-size:14px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);cursor:pointer;margin:6px 0 14px}
+iframe.preview{border:0;max-width:100%;display:block;margin:8px 0}
+.map{display:block;width:100%;height:auto;margin:.4em 0 .8em;border:1px solid var(--line);border-radius:var(--r);background:#dcebf7}.map .land{fill:var(--bg);stroke:var(--line);stroke-width:1}.map .cn{font:11px ui-sans-serif,system-ui,sans-serif;fill:var(--muted);text-anchor:middle}.map .nb{fill:var(--muted);stroke:var(--bg);stroke-width:1.5}.map .nl{font:bold 11px ui-sans-serif,system-ui,sans-serif;fill:var(--fg)}.map .me{fill:var(--accent);stroke:var(--bg);stroke-width:2}@media (prefers-color-scheme:dark){.map{background:#0b2236}}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 16px;
+padding-bottom:12px;border-bottom:1px solid var(--line)}
+.top .brand{margin:0}
+nav.main{display:flex;align-items:center;gap:16px;font-size:14px}
+nav.main a,nav.main summary{color:var(--fg);text-decoration:none;font-weight:550}
+nav.main a:hover,nav.main summary:hover{color:var(--accent);text-decoration:underline}
+details.states{position:relative}
+details.states summary{cursor:pointer;list-style:none;padding-right:13px;position:relative}
+details.states summary::-webkit-details-marker{display:none}
+details.states summary::after{content:"";position:absolute;right:0;top:45%;border:4px solid transparent;
+border-top-color:currentColor}
+details.states[open] summary::after{top:15%;border-top-color:transparent;border-bottom-color:currentColor}
+details.states .menu{position:absolute;z-index:30;top:calc(100% + 8px);left:-10px;min-width:150px;
+background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 0;
+box-shadow:0 8px 24px rgba(0,0,0,.12)}
+details.states .menu a{display:block;padding:8px 14px;font-weight:500}
+details.states .menu a:hover{background:var(--card);text-decoration:none}
+details.states .menu a.all{border-top:1px solid var(--line);margin-top:4px;padding-top:9px;
+color:var(--muted);font-size:13px}
+form.find{position:relative;flex:1 1 220px;max-width:280px;margin-left:auto}
+form.find input{width:100%;font:inherit;font-size:14px;padding:7px 10px;color:var(--fg);
+background:var(--card);border:1px solid var(--line);border-radius:8px}
+form.find input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.results{position:absolute;z-index:20;top:calc(100% + 4px);left:0;right:0;max-height:340px;
+overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;
+box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.results a{display:block;padding:7px 10px;color:var(--fg);text-decoration:none;font-size:14px}
+.results a small{display:block;color:var(--muted);font-size:12px}
+.results a.on,.results a:hover{background:var(--card)}
+.results p{margin:0;padding:8px 10px;font-size:13px;color:var(--muted)}
+.starbar{margin:-4px 0 10px}
+button.star{font:inherit;font-size:14px;font-weight:600;padding:5px 12px;border-radius:var(--rs);cursor:pointer;
+border:1px solid var(--accent);background:transparent;color:var(--accent)}
+button.star[aria-pressed="true"]{background:var(--accent);color:#fff}
+.starbar a{font-size:13px;margin-left:10px}
+.fnav{font-size:13px}
+.fnav a{margin-right:12px}
+nav.jump{margin:12px 0 4px;line-height:2.2}
+nav.jump a{white-space:nowrap}
+ul.cols{columns:2;column-gap:28px;padding-left:18px;margin:.4em 0}
+ul.cols li{break-inside:avoid;margin:0 0 4px}
+@media (max-width:560px){form.find{max-width:none;flex-basis:100%;order:3}
+nav.main{gap:12px}ul.cols{columns:1}}
+
+.multi{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin:12px 0 6px}
+.panel h3{font-size:14px;margin:0;line-height:1.35}
+.panel p{margin:0 0 2px;font-size:12.5px;color:var(--muted)}
+.panel svg{width:100%;height:auto;display:block;overflow:visible}
+.wash{fill:var(--accent);opacity:.12}
+.alertband{fill:var(--muted);opacity:.12}
+.peak{fill:var(--accent);stroke:var(--bg);stroke-width:2}
+.panel{position:relative}
+.hov{cursor:crosshair;touch-action:pan-y}
+.xh{stroke:var(--muted);stroke-width:1}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);
+border-radius:6px;padding:4px 7px;font-size:12px;line-height:1.35;white-space:nowrap;
+box-shadow:0 4px 12px rgba(0,0,0,.12);z-index:5}
+.stem{stroke:var(--line);stroke-width:1.5}
+.hollow{fill:var(--bg);stroke:var(--accent);stroke-width:2}
+.feature{border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px;margin:18px 0}
+.feature h2{border:0;margin:0 0 .2em;padding:0}
+@media (max-width:560px){.multi{grid-template-columns:1fr}}
+
+.regions{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:6px 0 4px}
+.regions a{display:block;border:1px solid var(--line);border-radius:8px;padding:8px 10px;
+text-decoration:none;color:var(--fg);font-weight:550;font-size:14px;line-height:1.3}
+.regions a:hover{border-color:var(--accent)}
+.regions small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:2px}
+h3.state{margin:1.1em 0 .1em;font-size:15px}
+h3.state a{color:var(--fg)}
+@media (max-width:760px){.regions{grid-template-columns:1fr 1fr}}
+.regions{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.regions a{padding:10px 12px;border-radius:var(--r);background:var(--card);transition:border-color .15s}
+.regions a.warm{border-color:var(--alert);box-shadow:inset 3px 0 0 var(--alert)}
+.regions a.hot{border-color:var(--over);box-shadow:inset 3px 0 0 var(--over)}
+.flag{display:block;margin-top:6px;font-size:11.5px;font-weight:600;line-height:1.3;color:var(--fg)}
+.flag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 6px 1px 0;
+vertical-align:middle}
+.flag.al::before{background:var(--alert)}.flag.fl::before{background:var(--over)}
+.flag.ok{font-weight:400;color:var(--muted)}.flag.ok::before{background:var(--line)}
+@media (max-width:560px){.regions{grid-template-columns:1fr 1fr}}
+
+.now{position:relative}
+.now:has(> .meter){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:22px}
+.now:has(> .meter) > :not(.meter){grid-column:1}
+.now > .meter{grid-column:2;grid-row:1 / span 12;align-self:start}
+.meter svg{display:block;width:230px;height:auto}
+.meter text{font:12px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:var(--fg)}
+.meter .mlab{font-weight:600}
+.meter .mval{fill:var(--muted)}
+.meter .tube{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.meter .water{fill:var(--accent);opacity:.85}
+.meter .ptr{fill:var(--fg)}
+.meter .rec{stroke:var(--fg);stroke-width:1.5;stroke-dasharray:4 3}
+.meter .lead{fill:none;stroke:var(--muted);stroke-width:1;opacity:.7}
+.s-action{fill:#e0b000;stroke:#e0b000}.s-minor{fill:#f08c00;stroke:#f08c00}
+.s-moderate{fill:#e03131;stroke:#e03131}.s-major{fill:#9c36b5;stroke:#9c36b5}
+.s-bank{fill:#e03131;stroke:#e03131}
+@media (max-width:640px){.now:has(> .meter){column-gap:12px}
+.meter svg{width:170px}}
+@media (max-width:400px){.now:has(> .meter){display:block}
+.now > .meter{margin-top:14px}.meter svg{width:230px}}
+
+figure.vc{margin:12px 0 8px;padding:0 0 26px 48px;position:relative}
+.vc .pa{position:relative;height:var(--h,250px)}
+.vc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.vc svg *{vector-effect:non-scaling-stroke}
+.vc .yl,.vc .xl,.vc .rl,.vc .pl{position:absolute;font-size:12px;line-height:1;white-space:nowrap;
+color:var(--muted);font-variant-numeric:tabular-nums;pointer-events:none}
+.vc .yl{right:calc(100% + 7px);transform:translateY(-50%)}
+.vc .xl{top:calc(100% + 8px);transform:translateX(-50%)}
+.vc .rl{right:4px;transform:translateY(-100%);margin-top:-3px;color:var(--fg);font-weight:600;
+font-size:11.5px;background:color-mix(in srgb,var(--bg) 82%,transparent);padding:1px 4px;border-radius:3px}
+.vc .rl i{display:inline-block;width:10px;height:3px;margin:0 5px 2px 0;border-radius:2px;
+vertical-align:middle}
+.vc .pl{transform:translate(-50%,-140%);color:var(--fg);font-weight:600}
+.vc .vxh{position:absolute;top:0;bottom:0;width:1px;background:var(--muted);pointer-events:none}
+.vc .vdot{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;
+background:var(--accent);box-shadow:0 0 0 2px var(--bg);pointer-events:none}
+.vc .vtip{position:absolute;z-index:6;pointer-events:none;background:var(--bg);color:var(--fg);
+border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px;line-height:1.35;
+white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.vc[data-tips] .pa{cursor:crosshair;touch-action:pan-y}
+.vc .g{stroke:var(--line);stroke-width:1}
+.vc .tr{fill:none;stroke:var(--accent);stroke-width:2.25;stroke-linejoin:round}
+.vc .bd{fill:var(--accent);opacity:.1}
+.vc .br{fill:var(--accent);opacity:.8}
+.vc .rn{fill:#0891b2;opacity:.75}
+.vc .rf{stroke-width:1.5;stroke-dasharray:6 4}
+.vc .st{stroke:var(--line);stroke-width:1.5}
+.vc .dt{stroke:var(--accent);stroke-width:9;stroke-linecap:round}
+.vc .dh{stroke:var(--accent);stroke-width:9;stroke-linecap:round}
+.vc .dh2{stroke:var(--bg);stroke-width:4.5;stroke-linecap:round}
+.vc .dg{stroke:var(--muted);stroke-width:9;stroke-linecap:round;opacity:.4}
+.vc .dg2{stroke:var(--bg);stroke-width:4.5;stroke-linecap:round}
+@media (max-width:560px){figure.vc{padding-left:40px}.vc .pa{height:var(--hm,200px)}
+.vc .yl,.vc .xl{font-size:11px}.vc .xl.alt{display:none}}
+
+nav.jump{position:sticky;top:0;z-index:15;display:flex;gap:6px;overflow-x:auto;
+scrollbar-width:none;margin:16px -18px 4px;padding:8px 18px;background:var(--bg);
+border-bottom:1px solid var(--line);line-height:1.3}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;margin:0;padding:5px 12px;border:1px solid var(--line);border-radius:999px;
+color:var(--fg);text-decoration:none;font-size:13px;font-weight:550}
+nav.jump a:hover{border-color:var(--accent)}
+nav.jump a.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+h2[id]{scroll-margin-top:58px}
+
+@media (max-width:560px){
+table.stack{min-width:0;width:100%}
+table.stack thead{display:none}
+table.stack,table.stack tbody,table.stack td{display:block}
+table.stack tr{display:flex;flex-wrap:wrap;gap:3px 16px;padding:9px 2px;
+border-bottom:1px solid var(--line)}
+table.stack td{padding:0;border:0;text-align:left;white-space:normal;font-size:14px}
+table.stack td:first-child{flex-basis:100%;font-size:15px;font-weight:600;margin-bottom:1px}
+table.stack td[data-label]::before{content:attr(data-label);margin-right:5px;font-size:11px;
+font-weight:500;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+table.stack td:first-child::before{display:none}
+.scroll:has(> table.stack){overflow-x:visible}
+}
+
+.trend{display:flex;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;padding:0}
+.trend span{display:inline-block;font-size:13.5px;font-weight:600;padding:3px 10px;border-radius:999px;
+background:var(--bg);border:1px solid var(--line)}
+.trend span.over{border-color:var(--over)}
+.trend span.over::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;
+background:var(--over);margin:0 6px 1px 0;vertical-align:middle}
+.lead-b h2{margin-top:1.4em}
+@media (min-width:1000px){
+.lead2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+.lead-a .meter svg{width:180px}
+.lead-a .now:has(> .meter){column-gap:16px}
+.lead-a .now dl{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:8px 12px}
+.lead-a .now dt{font-size:11px;letter-spacing:.03em}
+.lead-b h2{margin-top:0;padding-top:0;border-top:0;font-size:16px}
+.lead-b figure.vc{margin-top:6px}
+}
+.grp{margin-top:2.4em}
+.grp-h{margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+color:var(--muted);padding:8px 0 0;border-top:3px solid var(--line)}
+.grp > h2:first-of-type,.grp > .grp-h + h2{margin-top:.5em;border-top:0;padding-top:.2em}
+details.more{margin:1.6em 0 0;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+details.more > summary{cursor:pointer;list-style:none;padding:11px 14px;font-weight:600;font-size:14.5px;
+color:var(--accent)}
+details.more > summary::-webkit-details-marker{display:none}
+details.more > summary::before{content:"+";display:inline-block;width:1.1em;font-weight:700}
+details.more[open] > summary::before{content:"\2212"}
+details.more > summary small{display:block;margin:2px 0 0 1.1em;font-weight:400;font-size:12.5px;
+color:var(--muted)}
+details.more[open] > summary small{display:none}
+details.more > .in{padding:0 14px 14px;background:var(--bg);border-radius:0 0 var(--r) var(--r)}
+details.more > .in > h2:first-child{margin-top:.6em}
+
+.smap{margin:14px 0 6px;max-width:860px}
+.smap svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;
+background:#dcebf7;border-radius:var(--r)}
+.smap .land{fill:var(--bg);stroke:var(--line);stroke-width:1}
+.smap .cn{font:11px ui-sans-serif,system-ui,sans-serif;fill:var(--muted);text-anchor:middle}
+.smap circle{stroke:var(--bg);stroke-width:1.5}
+.smap circle.none{fill:var(--bg);stroke:var(--muted);stroke-width:1.5}
+.smap circle.over{fill:var(--over)}.smap circle.near{fill:var(--near)}.smap circle.below{fill:var(--below)}
+.smap a:hover circle,.smap a:focus circle{stroke:var(--fg);stroke-width:2.5}
+.smap ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;padding:0;margin:8px 0 0;font-size:13px}
+.smap li i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 6px 1px 0;
+vertical-align:middle;border:1.5px solid transparent}
+.smap li i.none{border-color:var(--muted)}
+.smap p{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
+@media (prefers-color-scheme:dark){.smap svg{background:#0b2236}}
+button.allrows{font:inherit;font-size:14px;font-weight:600;margin:8px 0 0;padding:6px 14px;
+border-radius:var(--rs);border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+
+.brief{margin:1.4em 0 0}
+.brief h2{margin-top:0;padding-top:0;border-top:0;font-size:17px}
+.brief p{margin:.4em 0 0;max-width:72ch}
+</style><script type="application/ld+json">[{"@context":"https://schema.org","@type":"CollectionPage","name":"Cypress Creek Watershed Water Levels \u2013 14 Gauges","url":"https://gulfcoastgauges.com/harris-county/watershed/cypress-creek.html","description":"Current readings from all 14 Harris County Flood Warning System stream gauges in the Cypress Creek watershed, with distance to top of bank and 7-day history for each.","mainEntity":{"@type":"ItemList","numberOfItems":14,"itemListElement":[{"@type":"ListItem","position":1,"name":"Cypress Creek at Cypresswood Drive","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-cypresswood-drive.html"},{"@type":"ListItem","position":2,"name":"Cypress Creek at Eldridge Parkway N.","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-eldridge-parkway-n.html"},{"@type":"ListItem","position":3,"name":"Cypress Creek at Grant Road","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-grant-road.html"},{"@type":"ListItem","position":4,"name":"Cypress Creek at Huffmeister Road","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-huffmeister-road.html"},{"@type":"ListItem","position":5,"name":"Cypress Creek at I-45","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-i-45.html"},{"@type":"ListItem","position":6,"name":"Cypress Creek at Katy-Hockley Road","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-katy-hockley-road.html"},{"@type":"ListItem","position":7,"name":"Cypress Creek at Kuykendahl Road","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-kuykendahl-road.html"},{"@type":"ListItem","position":8,"name":"Cypress Creek at SH 249","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-sh-249.html"},{"@type":"ListItem","position":9,"name":"Cypress Creek at Sharp Road","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-sharp-road.html"},{"@type":"ListItem","position":10,"name":"Cypress Creek at Stuebner-Airline Road","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-stuebner-airline-road.html"},{"@type":"ListItem","position":11,"name":"Cypress Creek at US 290","url":"https://gulfcoastgauges.com/harris-county/cypress-creek-at-us-290.html"},{"@type":"ListItem","position":12,"name":"Little Mound Creek at Mathis Road","url":"https://gulfcoastgauges.com/harris-county/little-mound-creek-at-mathis-road.html"},{"@type":"ListItem","position":13,"name":"Live Oak at Penick Road","url":"https://gulfcoastgauges.com/harris-county/live-oak-at-penick-road.html"},{"@type":"ListItem","position":14,"name":"Mound Creek at FM 362","url":"https://gulfcoastgauges.com/harris-county/mound-creek-at-fm-362.html"}]}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Gulf Coast Gauges","item":"https://gulfcoastgauges.com/"},{"@type":"ListItem","position":2,"name":"Texas coast","item":"https://gulfcoastgauges.com/texas-coast/"},{"@type":"ListItem","position":3,"name":"Houston\u2013Galveston","item":"https://gulfcoastgauges.com/texas-coast/houston-galveston/"},{"@type":"ListItem","position":4,"name":"Cypress Creek watershed"}]}]</script><script src="/assets/find.js" defer></script></head><body><div class="wrap"><header class="top"><a class="brand" href="/"><picture><source srcset="/assets/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="/assets/logo.png" width="192" height="30" alt="Gulf Coast Gauges"></picture></a><nav class="main" aria-label="Sections"><a href="/texas-coast/houston-galveston/">Houston</a><details class="states"><summary>States</summary><div class="menu"><a href="/texas-coast/">Texas</a><a href="/louisiana/">Louisiana</a><a href="/mississippi/">Mississippi</a><a href="/alabama/">Alabama</a><a href="/florida/">Florida</a><a href="/" class="all">All regions</a></div></details><a href="/tides/">Tides</a><a href="/storms/">Storms</a><a href="/alerts/">Alerts</a></nav><form class="find" action="/gauges/" role="search"><input type="search" name="q" placeholder="Find a gauge, creek or road" aria-label="Find a gauge" autocomplete="off" spellcheck="false"><div class="results" role="listbox" hidden></div></form></header>
+<nav class="crumb"><a href="https://gulfcoastgauges.com/">Gulf Coast Gauges</a> &rsaquo; <a href="https://gulfcoastgauges.com/texas-coast/">Texas coast</a> &rsaquo; <a href="https://gulfcoastgauges.com/texas-coast/houston-galveston/">Houston–Galveston</a> &rsaquo; Cypress Creek watershed</nav>
+<h1>Cypress Creek watershed water levels</h1>
+<p class="sub">14 Harris County Flood Warning System gauges on 4 streams &middot; readings as published</p>
+<p class="muted feedlink"><a href="/feeds/watershed/cypress-creek.xml">RSS feed</a> for the Cypress Creek watershed: a new item when a gauge goes over its flood reference (top of bank, a flood stage), and NWS flood alerts. <a href="/feeds/">All feeds</a></p>
+<p>When this page was generated (Dec 11, 2026 at 8:35 PM CST), the gauge in this watershed with the least distance to its top of bank was <a href="/harris-county/live-oak-at-penick-road.html">Live Oak at Penick Road</a>, at 5.2 ft below top of bank.</p>
+<div class="note">No NWS alert for Harris County as of Dec 11, 2026 at 8:35 PM CST. <a href="https://alerts.weather.gov/" rel="nofollow noopener">Current alerts</a>.</div>
+<figure class="smap"><svg viewBox="0 0 720 460" role="img" aria-label="Map of Cypress Creek watershed gauges by their latest reading against their flood reference"><path class="land" d="M-353.4,153.8L-374.1,176.7L-310.1,294.1L-272.5,328.4L-235.1,345.0L-223.6,360.9L-177.8,369.6L-167.1,360.7L-159.4,383.7L-148.5,393.6L-143.0,424.3L-132.6,430.2L-133.8,439.9L-112.9,457.5L-118.5,471.4L-105.2,498.1L-90.8,507.9L-79.2,501.9L-60.5,509.1L-42.6,528.5L-17.6,540.7L6.2,538.2L21.6,556.0L69.2,555.0L75.5,534.3L74.7,518.5L63.1,507.6L71.5,496.3L62.6,493.9L55.1,501.1L43.1,492.3L45.2,487.3L63.7,481.6L75.3,488.8L73.3,472.0L84.2,464.4L79.0,454.8L63.6,456.8L63.4,447.9L57.9,439.0L65.4,430.4L56.3,390.1L39.7,380.1L11.5,377.7L-1.4,348.5L12.1,339.8L4.3,323.8L19.0,315.9L-6.1,301.4L3.5,287.2L-10.1,268.2L-2.6,258.2L12.8,263.1L8.7,252.8L-1.1,253.2L-3.5,241.6L9.5,249.6L16.6,233.4L10.1,217.7L24.9,210.3L17.3,192.9L3.6,191.5L5.7,177.1L-21.0,159.3L-20.8,154.5L-30.7,168.5L-82.1,149.8L-108.2,147.5L-114.4,133.7L-129.7,132.2L-297.5,158.7L-347.3,159.2L-353.4,153.8Z"/><path class="land" d="M21.6,556.0L43.4,567.3L43.1,584.3L54.5,589.9L56.7,608.7L46.7,609.0L47.4,632.8L60.5,633.9L71.1,641.5L61.3,649.8L43.3,650.1L43.4,666.1L60.5,689.7L75.2,697.0L93.6,699.9L107.4,719.1L111.1,743.1L125.1,750.7L134.8,764.6L122.2,776.0L125.1,784.4L144.8,789.5L166.0,801.8L163.7,815.2L177.8,843.9L200.7,846.7L237.8,807.8L248.0,817.9L275.3,795.2L344.2,822.4L364.9,820.5L363.9,806.8L381.7,788.6L391.4,791.1L400.3,778.5L397.5,771.9L403.8,767.7L401.6,756.3L408.9,737.7L423.5,733.0L417.4,707.2L421.3,696.1L486.6,695.3L515.1,574.4L462.6,546.0L380.5,502.2L216.8,395.8L124.1,436.8L109.0,437.1L109.3,447.3L63.4,447.9L63.6,456.8L79.0,454.8L84.2,464.4L73.3,472.0L75.3,488.8L63.7,481.6L45.2,487.3L43.1,492.3L55.1,501.1L62.6,493.9L71.5,496.3L63.1,507.6L74.7,518.5L75.5,534.3L69.2,555.0L21.6,556.0Z"/><path class="land" d="M-47.3,-306.2L-52.1,-301.7L-36.2,-274.9L-32.5,-274.1L-32.3,-249.8L-22.5,-238.0L-25.6,-231.9L-16.3,-221.3L-11.1,-200.5L-17.0,-192.5L-8.4,-184.6L-1.8,-164.1L9.9,-165.9L23.8,-158.7L23.3,-143.9L8.8,-144.4L-2.7,-114.4L-21.7,-113.5L-17.5,-98.7L-27.1,-68.5L0.5,-46.1L12.7,-51.3L13.0,-36.3L23.9,-33.1L14.1,-4.1L27.7,5.2L9.4,15.0L18.5,21.6L27.9,18.2L232.9,4.1L231.9,-89.4L225.8,-178.9L213.7,-325.6L189.3,-526.0L-37.4,-490.8L-48.4,-468.6L-33.1,-444.9L-38.6,-427.3L-37.0,-403.1L-44.4,-393.3L-34.2,-350.1L-47.3,-306.2Z"/><path class="land" d="M126.9,82.2L116.8,74.6L145.9,159.8L216.8,395.8L287.8,442.4L380.5,502.2L515.1,574.4L538.1,573.2L550.8,567.5L572.9,569.9L583.4,558.4L632.4,562.1L636.8,566.1L641.5,597.0L653.4,590.6L669.5,595.4L680.8,589.0L686.6,592.2L683.3,594.1L683.7,607.2L691.7,623.1L705.7,632.5L710.8,645.3L738.8,634.2L751.7,634.4L754.0,624.9L757.2,627.5L758.6,613.0L771.0,613.7L771.9,602.7L782.3,592.8L812.9,600.9L821.6,582.8L841.9,555.9L822.7,536.3L818.5,523.6L828.6,501.9L840.4,489.3L859.0,488.1L858.3,474.6L862.1,472.3L877.5,478.0L881.1,494.1L892.7,473.7L882.1,474.0L875.2,448.8L894.5,414.0L887.3,384.0L897.6,363.2L878.6,356.7L869.3,343.6L847.3,327.8L841.6,305.2L831.0,283.4L840.5,237.8L830.2,222.1L810.2,217.5L807.1,220.0L758.3,71.3L634.2,186.9L618.7,189.0L599.2,186.4L600.3,175.5L567.5,149.2L557.8,148.1L551.9,140.7L539.3,143.7L525.7,135.1L515.1,115.6L493.2,125.0L468.3,122.1L457.7,91.2L428.1,68.7L420.1,68.5L391.4,98.0L383.1,100.9L370.1,98.5L366.7,106.0L357.2,106.3L344.4,121.0L308.8,129.8L305.1,126.4L285.2,134.5L273.5,132.9L263.4,140.1L244.1,133.6L214.9,144.5L202.9,138.4L181.1,109.9L168.7,112.6L128.8,87.5L126.9,82.2Z"/><path class="land" d="M706.9,-81.1L807.1,220.0L810.2,217.5L830.2,222.1L840.5,237.8L831.0,283.4L843.8,313.8L1055.9,310.9L1244.2,309.3L1242.2,117.8L1129.8,118.5L1028.5,-205.5L941.9,-208.5L946.9,-203.2L706.9,-81.1Z"/><path class="land" d="M213.7,-325.6L231.9,-89.4L233.7,137.4L244.1,133.6L263.4,140.1L273.5,132.9L285.2,134.5L305.1,126.4L308.8,129.8L344.4,121.0L357.2,106.3L366.7,106.0L370.1,98.5L383.1,100.9L391.4,98.0L420.1,68.5L428.1,68.7L457.7,91.2L468.3,122.1L493.2,125.0L515.1,115.6L525.7,135.1L539.3,143.7L551.9,140.7L557.8,148.1L567.5,149.2L600.3,175.5L599.2,186.4L602.2,188.0L634.2,186.9L758.3,71.3L706.9,-81.1L662.6,-59.2L661.8,-65.7L679.1,-83.6L655.2,-109.9L636.5,-114.0L601.1,-133.2L569.7,-193.5L561.3,-221.3L385.4,-221.7L213.7,-325.6Z"/><path class="land" d="M-45.2,113.1L-54.7,115.9L-42.3,118.3L-40.6,129.5L-31.4,122.0L-25.6,126.8L-30.0,136.0L-18.9,141.8L-11.7,153.8L-20.8,154.5L-21.0,159.3L5.7,177.1L3.6,191.5L17.3,192.9L24.9,210.3L10.1,217.7L16.6,233.4L9.5,249.6L-3.5,241.6L-1.1,253.2L8.7,252.8L12.8,263.1L-2.6,258.2L-10.1,268.2L3.5,287.2L-6.1,301.4L19.0,315.9L4.3,323.8L12.1,339.8L-1.4,348.5L11.5,377.7L39.7,380.1L56.3,390.1L65.4,430.4L57.9,439.0L63.4,447.9L109.3,447.3L109.0,437.1L124.1,436.8L173.1,415.4L216.8,395.8L145.9,159.8L116.8,74.6L128.8,87.5L168.7,112.6L181.1,109.9L202.9,138.4L214.9,144.5L233.7,137.4L232.9,4.1L27.9,18.2L18.5,21.6L15.9,30.4L3.2,19.9L-7.5,33.3L-21.8,27.8L-30.4,37.5L-27.1,62.8L-31.1,75.9L-23.8,81.4L-27.4,93.4L-43.2,81.9L-48.4,85.5L-40.0,93.6L-51.8,93.2L-54.5,99.2L-45.2,113.1Z"/><path class="land" d="M-502.3,77.1L-486.2,86.5L-481.7,95.7L-458.3,88.3L-443.2,90.3L-422.5,73.8L-419.7,85.2L-392.8,90.2L-397.2,103.2L-387.9,111.3L-382.8,123.7L-383.3,149.7L-375.3,159.8L-374.1,176.7L-353.4,153.8L-347.3,159.2L-297.5,158.7L-129.7,132.2L-114.4,133.7L-108.2,147.5L-82.1,149.8L-30.7,168.5L-20.8,154.5L-11.7,153.8L-18.9,141.8L-30.0,136.0L-25.6,126.8L-31.4,122.0L-40.6,129.5L-42.3,118.3L-54.7,115.9L-45.2,113.1L-54.5,99.2L-51.8,93.2L-40.0,93.6L-48.4,85.5L-43.2,81.9L-27.4,93.4L-23.8,81.4L-31.1,75.9L-27.1,62.8L-30.4,37.5L-21.8,27.8L-7.5,33.3L3.2,19.9L15.9,30.4L18.5,21.6L9.4,15.0L27.7,5.2L14.1,-4.1L23.9,-33.1L13.0,-36.3L12.7,-51.3L0.5,-46.1L-27.1,-68.5L-31.3,-78.3L-25.6,-85.6L-23.6,-101.5L-30.0,-109.7L-43.5,-107.7L-45.0,-123.7L-55.9,-127.9L-60.5,-113.6L-99.3,-98.6L-107.9,-102.3L-111.8,-92.8L-124.5,-98.0L-138.1,-113.8L-165.1,-100.7L-180.0,-100.6L-226.2,-79.7L-252.6,-79.7L-251.3,-75.6L-280.6,-63.4L-316.6,-58.5L-326.0,-62.8L-362.3,-44.3L-388.2,-39.8L-400.8,-32.1L-421.4,1.3L-445.7,-0.1L-459.7,14.7L-462.9,45.4L-502.3,77.1Z"/><text class="cn" x="596" y="349">Harris County</text><text class="cn" x="467" y="39">Montgomery County</text><a href="/harris-county/cypress-creek-at-cypresswood-drive.html"><title>Cypress Creek at Cypresswood Drive: 43.46 ft, 20.7 ft below top of bank</title><circle cx="585.0" cy="188.0" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-eldridge-parkway-n.html"><title>Cypress Creek at Eldridge Parkway N.: 102.87 ft, 19.7 ft below top of bank</title><circle cx="379.0" cy="243.6" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-grant-road.html"><title>Cypress Creek at Grant Road: 102.43 ft, 19.8 ft below top of bank</title><circle cx="385.7" cy="237.4" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-huffmeister-road.html"><title>Cypress Creek at Huffmeister Road: 110.36 ft, 17.1 ft below top of bank</title><circle cx="361.4" cy="247.6" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-i-45.html"><title>Cypress Creek at I-45: 64.20 ft, 21.3 ft below top of bank</title><circle cx="511.8" cy="183.5" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-katy-hockley-road.html"><title>Cypress Creek at Katy-Hockley Road: 145.52 ft, 11.8 ft below top of bank</title><circle cx="230.0" cy="257.2" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-kuykendahl-road.html"><title>Cypress Creek at Kuykendahl Road: 71.07 ft, 26.2 ft below top of bank</title><circle cx="476.8" cy="194.3" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-sh-249.html"><title>Cypress Creek at SH 249: 92.38 ft, 24.6 ft below top of bank</title><circle cx="406.9" cy="226.9" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-sharp-road.html"><title>Cypress Creek at Sharp Road: 154.35 ft, 9.8 ft below top of bank</title><circle cx="206.3" cy="282.3" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-stuebner-airline-road.html"><title>Cypress Creek at Stuebner-Airline Road: 80.09 ft, 22.6 ft below top of bank</title><circle cx="450.2" cy="209.2" r="6" class="below"/></a><a href="/harris-county/cypress-creek-at-us-290.html"><title>Cypress Creek at US 290: 120.64 ft, 15.8 ft below top of bank</title><circle cx="326.6" cy="251.6" r="6" class="below"/></a><a href="/harris-county/little-mound-creek-at-mathis-road.html"><title>Little Mound Creek at Mathis Road: 196.69 ft, 8.6 ft below top of bank</title><circle cx="156.0" cy="210.1" r="6" class="below"/></a><a href="/harris-county/live-oak-at-penick-road.html"><title>Live Oak at Penick Road: 180.44 ft, 5.2 ft below top of bank</title><circle cx="144.0" cy="259.2" r="6" class="below"/></a><a href="/harris-county/mound-creek-at-fm-362.html"><title>Mound Creek at FM 362: 215.03 ft, 6.3 ft below top of bank</title><circle cx="135.0" cy="177.7" r="6" class="below"/></a></svg><ul><li>Latest reading against each gauge&rsquo;s flood reference:</li><li><i style="background:var(--below)"></i>2 ft or more below <strong>14</strong></li></ul><p>Latest readings in the last 12 hours, as of Dec 11, 2026 at 8:35 PM CST. Each gauge against its own flood reference: top of bank for county gauges, an NWS flood stage, or a coastal flood threshold for tide gauges. A reading, not a forecast. Point at or tap a dot for its gauge.</p></figure>
+<h2>Cypress Creek</h2>
+<p class="muted">Ordered by water surface elevation, highest first, which generally runs upstream to downstream.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/cypress-creek-at-sharp-road.html">Sharp Road</a></td><td class="n" data-label="Level">154.35 ft</td><td class="n" data-label="Below bank">9.8 ft</td><td class="n" data-label="7-day closest">9.6 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-katy-hockley-road.html">Katy-Hockley Road</a></td><td class="n" data-label="Level">145.52 ft</td><td class="n" data-label="Below bank">11.8 ft</td><td class="n" data-label="7-day closest">11.5 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-us-290.html">US 290</a></td><td class="n" data-label="Level">120.64 ft</td><td class="n" data-label="Below bank">15.8 ft</td><td class="n" data-label="7-day closest">14.0 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-huffmeister-road.html">Huffmeister Road</a></td><td class="n" data-label="Level">110.36 ft</td><td class="n" data-label="Below bank">17.1 ft</td><td class="n" data-label="7-day closest">16.5 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-eldridge-parkway-n.html">Eldridge Parkway N.</a></td><td class="n" data-label="Level">102.87 ft</td><td class="n" data-label="Below bank">19.7 ft</td><td class="n" data-label="7-day closest">17.4 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-grant-road.html">Grant Road</a></td><td class="n" data-label="Level">102.43 ft</td><td class="n" data-label="Below bank">19.8 ft</td><td class="n" data-label="7-day closest">18.3 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-sh-249.html">SH 249</a></td><td class="n" data-label="Level">92.38 ft</td><td class="n" data-label="Below bank">24.6 ft</td><td class="n" data-label="7-day closest">22.0 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-stuebner-airline-road.html">Stuebner-Airline Road</a></td><td class="n" data-label="Level">80.09 ft</td><td class="n" data-label="Below bank">22.6 ft</td><td class="n" data-label="7-day closest">19.6 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-kuykendahl-road.html">Kuykendahl Road</a></td><td class="n" data-label="Level">71.07 ft</td><td class="n" data-label="Below bank">26.2 ft</td><td class="n" data-label="7-day closest">23.4 ft</td><td class="nw" data-label="Updated">73 minutes ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-i-45.html">I-45</a></td><td class="n" data-label="Level">64.20 ft</td><td class="n" data-label="Below bank">21.3 ft</td><td class="n" data-label="7-day closest">19.2 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+<tr><td><a href="/harris-county/cypress-creek-at-cypresswood-drive.html">Cypresswood Drive</a></td><td class="n" data-label="Level">43.46 ft</td><td class="n" data-label="Below bank">20.7 ft</td><td class="n" data-label="7-day closest">16.8 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+</tbody></table></div>
+<h2>Little Mound Creek</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/little-mound-creek-at-mathis-road.html">Mathis Road</a></td><td class="n" data-label="Level">196.69 ft</td><td class="n" data-label="Below bank">8.6 ft</td><td class="n" data-label="7-day closest">8.6 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+</tbody></table></div>
+<h2>Live Oak</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/live-oak-at-penick-road.html">Penick Road</a></td><td class="n" data-label="Level">180.44 ft</td><td class="n" data-label="Below bank">5.2 ft</td><td class="n" data-label="7-day closest">4.9 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+</tbody></table></div>
+<h2>Mound Creek</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Crossing</th><th class="n">Level</th><th class="n">Below bank</th><th class="n">7-day closest</th><th>Updated</th></tr></thead><tbody>
+<tr><td><a href="/harris-county/mound-creek-at-fm-362.html">FM 362</a></td><td class="n" data-label="Level">215.03 ft</td><td class="n" data-label="Below bank">6.3 ft</td><td class="n" data-label="7-day closest">6.0 ft</td><td class="nw" data-label="Updated">2 hours ago</td></tr>
+</tbody></table></div>
+<h2>Worst floods in this watershed</h2>
+<p>The Harris County Flood Control District lists 25 past floods across 14 of this watershed's gauges. The most widespread was <a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a>, over the top of bank at 14 of the 14 gauges that list it.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Flood</th><th>Peaks listed</th><th class="n">Gauges listing it</th><th class="n">Over top of bank</th><th>Most rain, 3 days to the peak</th></tr></thead><tbody>
+<tr><td><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="nw" data-label="Peaks listed">Aug 27, 2017</td><td class="n" data-label="Gauges listing it">14</td><td class="n" data-label="Over top of bank">14</td><td data-label="Most rain, 3 days to the peak">28.92 in at <a href="/harris-county/cypress-creek-at-sharp-road.html">Sharp Road</a></td></tr>
+<tr><td><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="nw" data-label="Peaks listed">Apr 18, 2016</td><td class="n" data-label="Gauges listing it">12</td><td class="n" data-label="Over top of bank">12</td><td data-label="Most rain, 3 days to the peak">17.68 in at <a href="/harris-county/little-mound-creek-at-mathis-road.html">Mathis Road</a></td></tr>
+<tr><td><a href="/floods/october-1994-flood.html">October 1994 Flood</a></td><td class="nw" data-label="Peaks listed">Oct 18, 1994</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">11</td><td data-label="Most rain, 3 days to the peak">9.58 in at <a href="/harris-county/cypress-creek-at-cypresswood-drive.html">Cypresswood Drive</a></td></tr>
+<tr><td><a href="/floods/october-1998-flood.html">October 1998 Flood</a></td><td class="nw" data-label="Peaks listed">Oct 18&ndash;19, 1998</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">11</td><td data-label="Most rain, 3 days to the peak">10.43 in at <a href="/harris-county/cypress-creek-at-stuebner-airline-road.html">Stuebner-Airline Road</a></td></tr>
+<tr><td><a href="/floods/tropical-storm-allison-2001.html">Tropical Storm Allison (2001)</a></td><td class="nw" data-label="Peaks listed">Jun 9, 2001</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">11</td><td data-label="Most rain, 3 days to the peak">19.08 in at <a href="/harris-county/cypress-creek-at-grant-road.html">Grant Road</a></td></tr>
+<tr><td><a href="/floods/july-2012-flood.html">July 2012 Flood</a></td><td class="nw" data-label="Peaks listed">Jul 12, 2012</td><td class="n" data-label="Gauges listing it">12</td><td class="n" data-label="Over top of bank">10</td><td data-label="Most rain, 3 days to the peak">14.96 in at <a href="/harris-county/little-mound-creek-at-mathis-road.html">Mathis Road</a></td></tr>
+<tr><td><a href="/floods/april-28-2009-flood.html">April 28, 2009 Flood</a></td><td class="nw" data-label="Peaks listed">Apr 28, 2009</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">9</td><td data-label="Most rain, 3 days to the peak">9.55 in at <a href="/harris-county/cypress-creek-at-huffmeister-road.html">Huffmeister Road</a></td></tr>
+<tr><td><a href="/floods/may-june-2016-flood.html">May–June 2016 Flood</a></td><td class="nw" data-label="Peaks listed">May 27, 2016</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">9</td><td data-label="Most rain, 3 days to the peak">7.12 in at <a href="/harris-county/little-mound-creek-at-mathis-road.html">Mathis Road</a></td></tr>
+<tr><td><a href="/floods/november-1998-flood.html">November 1998 Flood</a></td><td class="nw" data-label="Peaks listed">Nov 14, 1998</td><td class="n" data-label="Gauges listing it">11</td><td class="n" data-label="Over top of bank">8</td><td data-label="Most rain, 3 days to the peak">9.36 in at <a href="/harris-county/cypress-creek-at-grant-road.html">Grant Road</a></td></tr>
+<tr><td>David</td><td class="nw" data-label="Peaks listed">Sep 19&ndash;20, 1979</td><td class="n" data-label="Gauges listing it">7</td><td class="n" data-label="Over top of bank">7</td><td data-label="Most rain, 3 days to the peak">&mdash;</td></tr>
+</tbody></table></div>
+<p class="cap">From the past floods the county lists on each gauge's own page, grouped into one storm when the peaks are within 5 days of each other, and ranked by how many gauges went over the top of bank (today's top of bank; the oldest peaks were surveyed before decades of land subsidence). The top 10 of 25 are shown. It is the county's list of notable floods, not every high reading, and not every gauge goes back as far. Rain is the most the county's rain gauge at any of these gauges recorded on its peak day and the two days before it; a dash means none of them recorded rain then, which during a flood means they weren't reporting. A linked flood has its own page with every gauge's peak.</p>
+<h2>USGS gauges in this watershed</h2><ul>
+<li><a href="/usgs/cypress-creek-at-grant-rd-near-cypress.html">Cypress Creek at Grant Rd near Cypress</a>: 102.45 ft gage height, 19.5 ft below minor flood stage</li>
+<li><a href="/usgs/cypress-creek-at-house-hahl-rd-near-cypress.html">Cypress Creek at House-Hahl Rd near Cypress</a>: 129.50 ft gage height</li>
+<li><a href="/usgs/cypress-creek-at-katy-hockley-rd-near-hockley.html">Cypress Creek at Katy-Hockley Rd near Hockley</a>: 145.50 ft gage height, 11.8 ft below minor flood stage</li>
+<li><a href="/usgs/cypress-creek-at-sharp-rd-near-hockley.html">Cypress Creek at Sharp Rd near Hockley</a>: 154.34 ft gage height</li>
+<li><a href="/usgs/cypress-creek-at-stuebner-airline-rd-near-westfield.html">Cypress Creek at Stuebner-Airline Rd near Westfield</a>: 80.10 ft gage height</li>
+<li><a href="/usgs/cypress-creek-near-westfield.html">Cypress Creek near Westfield</a>: 64.20 ft gage height, 21.3 ft below minor flood stage</li>
+</ul>
+<h2>Historic floods at this watershed's USGS gauges</h2>
+<p>Of the historic floods on this site, <a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a> was the highest at all 6 USGS gauges here that recorded two or more of them.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Gauge</th><th>Highest flood</th><th class="n">Peak</th><th>Next highest</th><th class="n">Peak</th></tr></thead><tbody>
+<tr><td><a href="/usgs/cypress-creek-at-grant-rd-near-cypress.html">Cypress Creek at Grant Rd near Cypress</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">129.97 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">127.52 ft</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-house-hahl-rd-near-cypress.html">Cypress Creek at House-Hahl Rd near Cypress</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">149.30 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">148.18 ft</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-katy-hockley-rd-near-hockley.html">Cypress Creek at Katy-Hockley Rd near Hockley</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">162.85 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">162.34 ft</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-sharp-rd-near-hockley.html">Cypress Creek at Sharp Rd near Hockley</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">170.05 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">169.83 ft</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-stuebner-airline-rd-near-westfield.html">Cypress Creek at Stuebner-Airline Rd near Westfield</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">113.82 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">110.46 ft</td></tr>
+<tr><td><a href="/usgs/cypress-creek-near-westfield.html">Cypress Creek near Westfield</a></td><td data-label="Highest flood"><a href="/floods/hurricane-harvey-2017.html">Hurricane Harvey (2017)</a></td><td class="n" data-label="Peak">97.12 ft</td><td data-label="Next highest"><a href="/floods/tax-day-flood-2016.html">Tax Day Flood (2016)</a></td><td class="n" data-label="Peak">90.57 ft</td></tr>
+</tbody></table></div>
+<p class="muted">Gage height above each gauge's own datum, so peaks compare between floods at one gauge, not between gauges. Only floods measured on the gauge's current datum are counted.</p>
+<h2>Fastest rises at this watershed's USGS gauges</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Gauge</th><th class="n">Within 6 hours</th><th>Date</th><th class="n">Within 24 hours</th><th>Date</th></tr></thead><tbody>
+<tr><td><a href="/usgs/cypress-creek-at-stuebner-airline-rd-near-westfield.html">Cypress Creek at Stuebner-Airline Rd near Westfield</a></td><td class="n" data-label="Within 6 hours">25.00 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">27.34 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/cypress-creek-near-westfield.html">Cypress Creek near Westfield</a></td><td class="n" data-label="Within 6 hours">24.21 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">26.17 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-grant-rd-near-cypress.html">Cypress Creek at Grant Rd near Cypress</a></td><td class="n" data-label="Within 6 hours">19.05 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">23.77 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-house-hahl-rd-near-cypress.html">Cypress Creek at House-Hahl Rd near Cypress</a></td><td class="n" data-label="Within 6 hours">14.93 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">19.01 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-katy-hockley-rd-near-hockley.html">Cypress Creek at Katy-Hockley Rd near Hockley</a></td><td class="n" data-label="Within 6 hours">11.30 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">15.81 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+<tr><td><a href="/usgs/cypress-creek-at-sharp-rd-near-hockley.html">Cypress Creek at Sharp Rd near Hockley</a></td><td class="n" data-label="Within 6 hours">10.86 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td><td class="n" data-label="Within 24 hours">16.32 ft</td><td class="nw" data-label="Date">Apr 18, 2016</td></tr>
+</tbody></table></div>
+<p class="muted">The largest rise within 6 and within 24 hours in each gauge's USGS 15-minute record (since 2007 at the oldest); each gauge page lists more, and how they were found.</p>
+<h2>How to read these numbers</h2>
+<p><strong>Level</strong> is the water surface elevation above mean sea level, not a depth, so it is only comparable between readings at the same gauge. <strong>Below bank</strong> is the distance between that elevation and the top of the channel at that crossing, using the reference Harris County publishes with each reading. <strong>Closest in 7 days</strong> is the smallest that distance has been, from hourly averages over the last week. Each gauge page has the full history.</p>
+<footer>
+<p class="fnav"><a href="/">Home</a> <a href="/texas-coast/houston-galveston/">Houston</a> <a href="/texas-coast/">Texas</a> <a href="/louisiana/">Louisiana</a> <a href="/mississippi/">Mississippi</a> <a href="/alabama/">Alabama</a> <a href="/florida/">Florida</a> <a href="/storms/">Storms</a> <a href="/tides/">Tide gauges</a> <a href="/near-me/">Gauges near me</a> <a href="/rising/">Rising now</a> <a href="/my-gauges/">My gauges</a> <a href="/gauges/">All gauges</a> <a href="/army-corps/">Army Corps gauges</a> <a href="/lakes/">Lakes</a> <a href="/alerts/">Active alerts</a> <a href="/rainfall/">Houston rainfall</a> <a href="/rainfall/gulf-coast/">Gulf Coast rainfall</a> <a href="/water-temperature/">Water temperature</a> <a href="/floods/">Historic floods</a> <a href="/usgs/">USGS gauges</a> <a href="/feeds/">RSS feeds</a> <a href="/embed/">Embed a gauge</a> <a href="/about/">How this site works</a> Contact: <a class="mail" href="/about/#contact" data-u="contact" data-d="gulfcoastgauges.com">contact [at] gulfcoastgauges.com</a></p>
+<p><strong>Source.</strong> Stage readings are republished from the <a href="https://www.harriscountyfws.org/" rel="nofollow noopener">Harris County Flood Warning System</a>. Flood watches, advisories and warnings are issued by <a href="https://www.weather.gov/hgx/" rel="nofollow noopener">NWS Houston/Galveston</a>. This site is not affiliated with either agency.</p>
+<p><strong>No guidance, no forecast.</strong> This page reports measurements and official alert text only. It does not predict water levels, assess whether any road, property or route is passable, or advise any action. For decisions about safety, use <a href="https://www.weather.gov/hgx/" rel="nofollow noopener">official sources</a> and local emergency management.</p>
+<p><strong>Accuracy.</strong> HCFCD makes no representations, guarantees or warranties as to the availability, accuracy, completeness, currency or suitability of Flood Warning System data, and disclaims liability for actions taken or not taken based on it. Gauges can fail, report late, or report in error. Nothing here is verified independently.</p>
+<p>Readings recorded continuously since Sep 11, 2026 at 11:13 AM CDT. 404,103 readings from 349 sensors stored to date.</p>
+</footer></div></body></html>
