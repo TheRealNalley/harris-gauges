@@ -5,6 +5,6 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/rio-grande-valley.xml" rel="self" type="application/rss+xml"/>
 <description>Cameron, Hidalgo and Willacy counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 12 Dec 2026 12:35:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:50:02 GMT</lastBuildDate>
 <item><title>Port Isabel: at or above NWS minor</title><link>https://gulfcoastgauges.com/tides/port-isabel.html</link><guid isPermaLink="false">over|tides/port-isabel.html|2026-12-06T23:54:00+00:00</guid><pubDate>Mon, 07 Dec 2026 00:05:04 GMT</pubDate><description>Reading 1.15 ft at Dec 6, 2026 at 5:54 PM CST: at or above NWS minor. NOAA tide gauge, Cameron County, Rio Grande Valley. The latest reading and its history: https://gulfcoastgauges.com/tides/port-isabel.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 </channel></rss>
