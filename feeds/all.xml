@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/all.xml" rel="self" type="application/rss+xml"/>
 <description>Every region from the Rio Grande to Apalachicola. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 06:05:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:20:03 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.b990ba2a35948ab2271a29d0132b7c86ac44f8c0.001.1</guid><pubDate>Sat, 26 Dec 2026 02:54:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:54 PM CST, expires Dec 26, 2026 at 10:00 AM CST. Area: Calhoun, FL; Franklin, FL; Gulf, FL; Liberty, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -104,42 +104,6 @@ Sunday afternoon and continue falling to 7.5 feet by Wednesday
 evening.
 - Flood stage is 8.0 feet.
 - http://www.weather.gov/safety/flood Text as issued by NWS Mobile AL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 9:10PM EST until December 30 at 4:00PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.9b167d0716f01e1f82a0727033c7325b1d46a853.002.1</guid><pubDate>Sat, 26 Dec 2026 02:10:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:10PM EST until December 30 at 4:00PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:10 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Holmes, FL; Washington, FL.
-
-...The Flood Warning is extended for the following rivers in
-Alabama...Florida...
-
-Choctawhatchee River at Geneva (SR 52) affecting Geneva County.
-
-Choctawhatchee River near Caryville (US 90) affecting Washington
-and Holmes Counties.
-
-Choctawhatchee River near Newton (SR 134) affecting Dale County.
-
-...The Flood Warning continues for the following rivers in Florida...
-
-Choctawhatchee River near Bruce (SR 20) affecting Walton and
-Washington Counties.
-
-* WHAT...Minor flooding is occurring and minor flooding is forecast.
-
-* WHERE...Choctawhatchee River near Caryville (US 90).
-
-* WHEN...Until Wednesday afternoon.
-
-* IMPACTS...At 16.0 feet, Highway 279 south of Interstate 10 begins
-to flood in Washington County. Several rural roads in the area will
-also flood.
-
-* ADDITIONAL DETAILS...
-- At 7:00 PM CST Friday the stage was 15.5 feet.
-- Forecast...The river is expected to rise to a crest of 15.6 feet
-early Sunday morning. It will then fall below flood stage early
-Wednesday morning.
-- Flood stage is 14.0 feet.
-- Flood History...This crest compares to a previous crest of 15.6
-feet on 09/04/1937.
-- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.9b167d0716f01e1f82a0727033c7325b1d46a853.004.1</guid><pubDate>Sat, 26 Dec 2026 02:10:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:10 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning is extended for the following rivers in
@@ -176,42 +140,41 @@ early Sunday afternoon.
 - Flood History...This crest compares to a previous crest of 18.9
 feet on 04/04/2005.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.004.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Gadsden, FL; Leon, FL.
+<item><title>Flood Warning: Flood Warning issued December 25 at 9:10PM EST until December 30 at 4:00PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.9b167d0716f01e1f82a0727033c7325b1d46a853.002.1</guid><pubDate>Sat, 26 Dec 2026 02:10:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:10PM EST until December 30 at 4:00PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:10 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Holmes, FL; Washington, FL.
+
+...The Flood Warning is extended for the following rivers in
+Alabama...Florida...
+
+Choctawhatchee River at Geneva (SR 52) affecting Geneva County.
+
+Choctawhatchee River near Caryville (US 90) affecting Washington
+and Holmes Counties.
+
+Choctawhatchee River near Newton (SR 134) affecting Dale County.
 
 ...The Flood Warning continues for the following rivers in Florida...
 
-Ochlockonee River near Bloxham (SR 20) affecting Wakulla, Leon and
-Liberty Counties.
+Choctawhatchee River near Bruce (SR 20) affecting Walton and
+Washington Counties.
 
-Ochlockonee River near Havana (US 27) affecting Leon and Gadsden
-Counties.
+* WHAT...Minor flooding is occurring and minor flooding is forecast.
 
-Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden
-Counties.
+* WHERE...Choctawhatchee River near Caryville (US 90).
 
-...The Flood Warning is extended for the following rivers in
-Georgia...
+* WHEN...Until Wednesday afternoon.
 
-Ochlockonee River near Thomasville (US 84) affecting Grady and
-Thomas Counties.
-
-* WHAT...Moderate flooding is occurring and moderate flooding is
-forecast.
-
-* WHERE...Ochlockonee River near Concord (CR 12).
-
-* WHEN...Until further notice.
-
-* IMPACTS...At 44.0 feet, Major flood level. Homes flood along county
-highway 12.
+* IMPACTS...At 16.0 feet, Highway 279 south of Interstate 10 begins
+to flood in Washington County. Several rural roads in the area will
+also flood.
 
 * ADDITIONAL DETAILS...
-- At 8:46 PM EST Friday the stage was 40.9 feet.
-- Forecast...The river is expected to rise to a crest of 43.1 feet
-early tomorrow afternoon.
-- Flood stage is 36.0 feet.
-- Flood History...This crest compares to a previous crest of 43.1
-feet on 02/27/2013.
+- At 7:00 PM CST Friday the stage was 15.5 feet.
+- Forecast...The river is expected to rise to a crest of 15.6 feet
+early Sunday morning. It will then fall below flood stage early
+Wednesday morning.
+- Flood stage is 14.0 feet.
+- Flood History...This crest compares to a previous crest of 15.6
+feet on 09/04/1937.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.001.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Leon, FL; Liberty, FL; Wakulla, FL.
 
@@ -255,6 +218,43 @@ will then fall below flood stage early Wednesday afternoon.
 - Flood stage is 20.0 feet.
 - Flood History...This crest compares to a previous crest of 22.6
 feet on 04/17/1947.
+- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
+<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.004.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Gadsden, FL; Leon, FL.
+
+...The Flood Warning continues for the following rivers in Florida...
+
+Ochlockonee River near Bloxham (SR 20) affecting Wakulla, Leon and
+Liberty Counties.
+
+Ochlockonee River near Havana (US 27) affecting Leon and Gadsden
+Counties.
+
+Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden
+Counties.
+
+...The Flood Warning is extended for the following rivers in
+Georgia...
+
+Ochlockonee River near Thomasville (US 84) affecting Grady and
+Thomas Counties.
+
+* WHAT...Moderate flooding is occurring and moderate flooding is
+forecast.
+
+* WHERE...Ochlockonee River near Concord (CR 12).
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 44.0 feet, Major flood level. Homes flood along county
+highway 12.
+
+* ADDITIONAL DETAILS...
+- At 8:46 PM EST Friday the stage was 40.9 feet.
+- Forecast...The river is expected to rise to a crest of 43.1 feet
+early tomorrow afternoon.
+- Flood stage is 36.0 feet.
+- Flood History...This crest compares to a previous crest of 43.1
+feet on 02/27/2013.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Gadsden, FL; Leon, FL.
 
