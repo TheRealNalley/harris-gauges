@@ -1,0 +1,10 @@
+gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
+Econfina Creek near Bennett,02359500,Bay County,https://gulfcoastgauges.com/usgs/econfina-creek-near-bennett.html,7.03,7.68,2026-12-15T13:00:00Z,2026-12-15 07:00:00 CST,0.65,10.6
+Choctawhatchee River at Caryville,02365500,Holmes County,https://gulfcoastgauges.com/usgs/choctawhatchee-river-at-caryville.html,7.98,7.97,2026-12-12T19:00:00Z,2026-12-12 13:00:00 CST,-0.01,14
+Choctawhatchee River near Pittman,02365200,Holmes County,https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-pittman.html,11.83,12.7,2026-12-17T04:15:00Z,2026-12-16 22:15:00 CST,0.87,23
+Chipola River near Altha,02359000,Calhoun County,https://gulfcoastgauges.com/usgs/chipola-river-near-altha.html,10.71,11.69,2026-12-15T15:30:00Z,2026-12-15 09:30:00 CST,0.98,22
+Holmes Creek at Vernon,02366000,Washington County,https://gulfcoastgauges.com/usgs/holmes-creek-at-vernon.html,13.19,13.53,2026-12-14T22:00:00Z,2026-12-14 16:00:00 CST,0.34,24
+Apalachicola River near Blountstown,02358700,Calhoun County,https://gulfcoastgauges.com/usgs/apalachicola-river-near-blountstown.html,4.83,5.42,2026-12-17T10:15:00Z,2026-12-17 04:15:00 CST,0.59,17
+Apalachicola R.ab Chipola Cutoff near Wewahitchka,02358754,Gulf County,https://gulfcoastgauges.com/usgs/apalachicola-r-ab-chipola-cutoff-near-wewahitchka.html,15.22,15.91,2026-12-16T16:45:00Z,2026-12-16 10:45:00 CST,0.69,
+IWW East of Gulf County Canal near Port St Joe,295308085143700,Gulf County,https://gulfcoastgauges.com/usgs/iww-east-of-gulf-county-canal-near-port-st-joe.html,-0.27,2.55,2026-12-14T09:15:00Z,2026-12-14 04:15:00 EST,2.82,
+IWW West of Gulf County Canal near Port St Joe,295323085151700,Gulf County,https://gulfcoastgauges.com/usgs/iww-west-of-gulf-county-canal-near-port-st-joe.html,-0.23,2.61,2026-12-14T09:15:00Z,2026-12-14 04:15:00 EST,2.84,

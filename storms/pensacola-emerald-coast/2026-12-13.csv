@@ -1,0 +1,15 @@
+gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
+Bruce Creek at SH 81 near Redbay,02365769,Walton County,https://gulfcoastgauges.com/usgs/bruce-creek-at-sh-81-near-redbay.html,14.27,14.72,2026-12-16T12:15:00Z,2026-12-16 06:15:00 CST,0.45,18
+Big Coldwater Creek near Milton,02370500,Santa Rosa County,https://gulfcoastgauges.com/usgs/big-coldwater-creek-near-milton.html,3.27,5.65,2026-12-15T22:00:00Z,2026-12-15 16:00:00 CST,2.38,10
+Shoal River near Crestview,02369000,Okaloosa County,https://gulfcoastgauges.com/usgs/shoal-river-near-crestview.html,6.36,6.45,2026-12-16T03:45:00Z,2026-12-15 21:45:00 CST,0.09,8
+Choctawhatchee River near Bruce,02366500,Walton County,https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html,8.96,9.6,2026-12-15T13:15:00Z,2026-12-15 07:15:00 CST,0.64,14
+Shoal River near Mossy Head,02368500,Walton County,https://gulfcoastgauges.com/usgs/shoal-river-near-mossy-head.html,7.68,8.83,2026-12-15T12:15:00Z,2026-12-15 06:15:00 CST,1.15,14
+Blackwater River near Baker,02370000,Okaloosa County,https://gulfcoastgauges.com/usgs/blackwater-river-near-baker.html,2.39,4.77,2026-12-15T22:00:00Z,2026-12-15 16:00:00 CST,2.38,11
+Yellow River at Milligan,02368000,Okaloosa County,https://gulfcoastgauges.com/usgs/yellow-river-at-milligan.html,3.81,4.86,2026-12-17T10:45:00Z,2026-12-17 04:45:00 CST,1.05,12
+Perdido River at Barrineau Park,02376500,Escambia County,https://gulfcoastgauges.com/usgs/perdido-river-at-barrineau-park.html,2.27,4.68,2026-12-15T18:00:00Z,2026-12-15 12:00:00 CST,2.41,13
+Escambia River near Century,02375500,Santa Rosa County,https://gulfcoastgauges.com/usgs/escambia-river-near-century.html,4.47,5.77,2026-12-17T04:30:00Z,2026-12-16 22:30:00 CST,1.3,17
+Yellow River near Oak Grove,02367900,Okaloosa County,https://gulfcoastgauges.com/usgs/yellow-river-near-oak-grove.html,82.49,85.09,2026-12-17T00:15:00Z,2026-12-16 18:15:00 CST,2.6,
+Yellow River near Milton,02369600,Santa Rosa County,https://gulfcoastgauges.com/usgs/yellow-river-near-milton.html,37.87,39.77,2026-12-14T13:15:00Z,2026-12-14 07:15:00 CST,1.9,
+Blackwater River near Harold,02370140,Santa Rosa County,https://gulfcoastgauges.com/usgs/blackwater-river-near-harold.html,4.06,5.46,2026-12-16T19:00:00Z,2026-12-16 13:00:00 CST,1.4,
+Escambia River near Molino,02376033,Escambia County,https://gulfcoastgauges.com/usgs/escambia-river-near-molino.html,0.73,3.15,2026-12-14T11:30:00Z,2026-12-14 05:30:00 CST,2.42,
+Elevenmile Creek near West Pensacola,02376115,Escambia County,https://gulfcoastgauges.com/usgs/elevenmile-creek-near-west-pensacola.html,5.44,8.95,2026-12-14T13:30:00Z,2026-12-14 07:30:00 CST,3.51,

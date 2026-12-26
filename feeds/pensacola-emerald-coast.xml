@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Gulf Coast Gauges: Pensacola and the Emerald Coast</title>
+<link>https://gulfcoastgauges.com/florida/pensacola-emerald-coast/</link>
+<atom:link href="https://gulfcoastgauges.com/feeds/pensacola-emerald-coast.xml" rel="self" type="application/rss+xml"/>
+<description>Escambia, Okaloosa, Santa Rosa and Walton counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
+<language>en-us</language><ttl>15</ttl>
+<lastBuildDate>Sat, 26 Dec 2026 05:20:04 GMT</lastBuildDate>
+<item><title>Flood Warning: Flood Warning issued December 25 at 8:24PM CST until December 26 at 2:51AM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.bf3ea0685810979ede158fa8d90ad456e53df95a.001.1</guid><pubDate>Sat, 26 Dec 2026 02:24:00 GMT</pubDate><description>Flood Warning issued December 25 at 8:24PM CST until December 26 at 2:51AM CST by NWS Mobile AL Issued Dec 25, 2026 at 8:24 PM CST, expires Dec 26, 2026 at 3:00 AM CST. Area: Covington, AL; Escambia, AL; Okaloosa, FL; Santa Rosa, FL.
+
+...The Flood Warning is extended for the following river in
+Florida...Alabama...
+
+Blackwater River Near Baker affecting Covington, Okaloosa, Escambia
+and Santa Rosa Counties.
+
+* WHAT...Minor flooding is occurring.
+
+* WHERE...Blackwater River near Baker.
+
+* WHEN...Until late tonight.
+
+* IMPACTS...At 11.0 feet, minor flooding of secondary roads and
+lowlands from the Highway 4 Bridge downstream.
+
+* ADDITIONAL DETAILS...
+- At 8:00 PM CST Friday the stage was 11.2 feet.
+- Forecast...The river is expected to fall below flood stage this
+evening and continue falling to 4.1 feet by Wednesday evening.
+- Flood stage is 11.0 feet.
+- http://www.weather.gov/safety/flood Text as issued by NWS Mobile AL.</description></item>
+<item><title>Flood Warning: Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.47818e7e0855d7a96ba748f82960db1e944651c8.001.1</guid><pubDate>Sat, 26 Dec 2026 02:22:00 GMT</pubDate><description>Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL Issued Dec 25, 2026 at 8:22 PM CST, expires Dec 26, 2026 at 8:30 AM CST. Area: Okaloosa, FL.
+
+...The Flood Warning continues for the following river in Florida...
+
+Shoal River Near Crestview affecting Okaloosa County.
+
+For the Shoal River...including Crestview...Minor flooding is
+forecast.
+
+* WHAT...Minor flooding is occurring and minor flooding is forecast.
+
+* WHERE...Shoal River near Crestview.
+
+* WHEN...Until Sunday evening.
+
+* IMPACTS...At 11.0 feet, flooding becomes a threat to the Trevor
+Court and Rattlesnake Bluff areas.
+
+* ADDITIONAL DETAILS...
+- At 7:15 PM CST Friday the stage was 11.3 feet.
+- Forecast...The river is expected to fall below flood stage early
+Sunday afternoon and continue falling to 7.5 feet by Wednesday
+evening.
+- Flood stage is 8.0 feet.
+- http://www.weather.gov/safety/flood Text as issued by NWS Mobile AL.</description></item>
+<item><title>Flood Warning: Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.9b167d0716f01e1f82a0727033c7325b1d46a853.004.1</guid><pubDate>Sat, 26 Dec 2026 02:10:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:10 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Walton, FL; Washington, FL.
+
+...The Flood Warning is extended for the following rivers in
+Alabama...Florida...
+
+Choctawhatchee River at Geneva (SR 52) affecting Geneva County.
+
+Choctawhatchee River near Caryville (US 90) affecting Washington
+and Holmes Counties.
+
+Choctawhatchee River near Newton (SR 134) affecting Dale County.
+
+...The Flood Warning continues for the following rivers in Florida...
+
+Choctawhatchee River near Bruce (SR 20) affecting Walton and
+Washington Counties.
+
+* WHAT...Minor flooding is occurring and moderate flooding is
+forecast.
+
+* WHERE...Choctawhatchee River near Bruce (SR 20).
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 19.0 feet, In Walton County, several structures not
+elevated on BH Reddick Road flood. Access into the area is severely
+restricted above this level.
+
+* ADDITIONAL DETAILS...
+- At 7:45 PM CST Friday the stage was 14.3 feet.
+- Forecast...The river is expected to rise to a crest of 19.0 feet
+early Sunday afternoon.
+- Flood stage is 14.0 feet.
+- Flood History...This crest compares to a previous crest of 18.9
+feet on 04/04/2005.
+- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
+<item><title>Choctawhatchee River near Bruce: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html</link><guid isPermaLink="false">over|usgs/choctawhatchee-river-near-bruce.html|2026-12-26T00:45:00+00:00</guid><pubDate>Sat, 26 Dec 2026 01:05:03 GMT</pubDate><description>Reading 14.09 ft at Dec 25, 2026 at 6:45 PM CST: at or above minor flood stage. USGS gauge, Walton County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Big Coldwater Creek near Milton: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/big-coldwater-creek-near-milton.html</link><guid isPermaLink="false">over|usgs/big-coldwater-creek-near-milton.html|2026-12-24T18:00:00+00:00</guid><pubDate>Thu, 24 Dec 2026 18:20:03 GMT</pubDate><description>Reading 10.10 ft at Dec 24, 2026 at 12:00 PM CST: at or above minor flood stage. USGS gauge, Santa Rosa County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/big-coldwater-creek-near-milton.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Shoal River near Crestview: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/shoal-river-near-crestview.html</link><guid isPermaLink="false">over|usgs/shoal-river-near-crestview.html|2026-12-24T05:15:00+00:00</guid><pubDate>Thu, 24 Dec 2026 05:50:04 GMT</pubDate><description>Reading 8.03 ft at Dec 23, 2026 at 11:15 PM CST: at or above minor flood stage. USGS gauge, Okaloosa County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/shoal-river-near-crestview.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Perdido River at Barrineau Park: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/perdido-river-at-barrineau-park.html</link><guid isPermaLink="false">over|usgs/perdido-river-at-barrineau-park.html|2026-12-23T20:30:00+00:00</guid><pubDate>Wed, 23 Dec 2026 21:05:04 GMT</pubDate><description>Reading 13.09 ft at Dec 23, 2026 at 2:30 PM CST: at or above minor flood stage. USGS gauge, Escambia County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/perdido-river-at-barrineau-park.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Shoal River near Mossy Head: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/shoal-river-near-mossy-head.html</link><guid isPermaLink="false">over|usgs/shoal-river-near-mossy-head.html|2026-12-23T19:15:00+00:00</guid><pubDate>Wed, 23 Dec 2026 20:20:04 GMT</pubDate><description>Reading 14.20 ft at Dec 23, 2026 at 1:15 PM CST: at or above minor flood stage. USGS gauge, Walton County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/shoal-river-near-mossy-head.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Bruce Creek at SH 81 near Redbay: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/bruce-creek-at-sh-81-near-redbay.html</link><guid isPermaLink="false">over|usgs/bruce-creek-at-sh-81-near-redbay.html|2026-12-23T19:45:00+00:00</guid><pubDate>Wed, 23 Dec 2026 20:05:03 GMT</pubDate><description>Reading 18.00 ft at Dec 23, 2026 at 1:45 PM CST: at or above minor flood stage. USGS gauge, Walton County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/bruce-creek-at-sh-81-near-redbay.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Blackwater River near Baker: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/blackwater-river-near-baker.html</link><guid isPermaLink="false">over|usgs/blackwater-river-near-baker.html|2026-12-23T19:00:00+00:00</guid><pubDate>Wed, 23 Dec 2026 19:20:04 GMT</pubDate><description>Reading 11.08 ft at Dec 23, 2026 at 1:00 PM CST: at or above minor flood stage. USGS gauge, Okaloosa County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/blackwater-river-near-baker.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+<item><title>Old Pass Lagoon at Destin: at or above moderate flood stage</title><link>https://gulfcoastgauges.com/nws-gauges/old-pass-lagoon-at-destin.html</link><guid isPermaLink="false">over|nws-gauges/old-pass-lagoon-at-destin.html|2026-12-18T21:49:00+00:00</guid><pubDate>Fri, 18 Dec 2026 23:05:03 GMT</pubDate><description>Reading 4.09 ft at Dec 18, 2026 at 3:49 PM CST: at or above moderate flood stage. NWS gauge, Okaloosa County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/nws-gauges/old-pass-lagoon-at-destin.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
+</channel></rss>

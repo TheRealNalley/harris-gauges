@@ -1,0 +1,18 @@
+gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
+West Hobolochitto Creek near Mcneill,02492360,Pearl River County,https://gulfcoastgauges.com/usgs/west-hobolochitto-creek-near-mcneill.html,6.03,12.82,2026-12-24T09:45:00Z,2026-12-24 03:45:00 CST,6.79,15
+Wolf River at Belle Ferry Road near Long Beach,02481521,Harrison County,https://gulfcoastgauges.com/usgs/wolf-river-at-belle-ferry-road-near-long-beach.html,3.66,6.01,2026-12-24T08:45:00Z,2026-12-24 02:45:00 CST,2.35,8
+Jourdan River near Bay St Louis,02481660,Hancock County,https://gulfcoastgauges.com/usgs/jourdan-river-near-bay-st-louis.html,2.54,3.2,2026-12-23T05:45:00Z,2026-12-22 23:45:00 CST,0.66,6
+Tchoutacabouffa River near D'iberville,02480590,Harrison County,https://gulfcoastgauges.com/usgs/tchoutacabouffa-river-near-diberville.html,3,4.76,2026-12-24T00:30:00Z,2026-12-23 18:30:00 CST,1.76,8
+Escatawpa River at I-10 near Orange Grove,0248018020,Jackson County,https://gulfcoastgauges.com/usgs/escatawpa-river-at-i-10-near-orange-grove.html,2.4,2.93,2026-12-23T07:30:00Z,2026-12-23 01:30:00 CST,0.53,8
+East Hobolochitto Creek near Caesar,02492343,Pearl River County,https://gulfcoastgauges.com/usgs/east-hobolochitto-creek-near-caesar.html,4.23,8.51,2026-12-24T16:45:00Z,2026-12-24 10:45:00 CST,4.28,15
+Pascagoula River at Graham Ferry,02479310,Jackson County,https://gulfcoastgauges.com/usgs/pascagoula-river-at-graham-ferry.html,3.34,8.78,2026-12-26T04:45:00Z,2026-12-25 22:45:00 CST,5.44,16
+Biloxi River at Wortham,02481000,Harrison County,https://gulfcoastgauges.com/usgs/biloxi-river-at-wortham.html,-0.43,8.53,2026-12-23T22:00:00Z,2026-12-23 16:00:00 CST,8.96,16
+Pascagoula River at Merrill,02479000,George County,https://gulfcoastgauges.com/usgs/pascagoula-river-at-merrill.html,2.9,7.78,2026-12-24T22:15:00Z,2026-12-24 16:15:00 CST,4.88,22
+Wolf River near Landon,02481510,Harrison County,https://gulfcoastgauges.com/usgs/wolf-river-near-landon.html,5.22,12.57,2026-12-23T19:15:00Z,2026-12-23 13:15:00 CST,7.35,27
+Red Creek at Vestry,02479300,George County,https://gulfcoastgauges.com/usgs/red-creek-at-vestry.html,5.88,13.08,2026-12-25T03:45:00Z,2026-12-24 21:45:00 CST,7.2,
+Biloxi River near Lyman,02481130,Harrison County,https://gulfcoastgauges.com/usgs/biloxi-river-near-lyman.html,6.39,14.01,2026-12-24T05:30:00Z,2026-12-23 23:30:00 CST,7.62,
+Old Fort Bayou at Ocean Springs,02481299,Jackson County,https://gulfcoastgauges.com/usgs/old-fort-bayou-at-ocean-springs.html,1.6,2.36,2026-12-23T03:15:00Z,2026-12-22 21:15:00 CST,0.76,
+East Pearl River at Csx Railroad near Claiborne,301141089320300,Hancock County,https://gulfcoastgauges.com/usgs/east-pearl-river-at-csx-railroad-near-claiborne.html,1.97,2.62,2026-12-23T06:45:00Z,2026-12-23 00:45:00 CST,0.65,
+Mississippi Sound at USGS Merrill Shell Bank Light,301429089145600,Jackson County,https://gulfcoastgauges.com/usgs/mississippi-sound-at-usgs-merrill-shell-bank-light.html,4.27,4.82,2026-12-23T03:45:00Z,2026-12-22 21:45:00 CST,0.55,
+Mississippi Sound at USGS Round Island Light,301849088350000,Jackson County,https://gulfcoastgauges.com/usgs/mississippi-sound-at-usgs-round-island-light.html,3.16,3.9,2026-12-23T02:45:00Z,2026-12-22 20:45:00 CST,0.74,
+Biloxi Bay at Point Cadet Harbor at Biloxi,302318088512600,Harrison County,https://gulfcoastgauges.com/usgs/biloxi-bay-at-point-cadet-harbor-at-biloxi.html,1.49,2.39,2026-12-23T02:15:00Z,2026-12-22 20:15:00 CST,0.9,
