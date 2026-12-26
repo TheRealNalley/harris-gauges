@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/panama-city.xml" rel="self" type="application/rss+xml"/>
 <description>Bay, Calhoun, Gulf, Holmes and Washington counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 06:20:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:35:03 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#panama-city</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.b990ba2a35948ab2271a29d0132b7c86ac44f8c0.001.1</guid><pubDate>Sat, 26 Dec 2026 02:54:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:54 PM CST, expires Dec 26, 2026 at 10:00 AM CST. Area: Calhoun, FL; Franklin, FL; Gulf, FL; Liberty, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
