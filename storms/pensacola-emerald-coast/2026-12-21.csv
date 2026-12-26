@@ -1,6 +1,6 @@
 gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
 Bruce Creek at SH 81 near Redbay,02365769,Walton County,https://gulfcoastgauges.com/usgs/bruce-creek-at-sh-81-near-redbay.html,12.18,22.81,2026-12-24T03:45:00Z,2026-12-23 21:45:00 CST,10.63,18
-Yellow River at Milligan,02368000,Okaloosa County,https://gulfcoastgauges.com/usgs/yellow-river-at-milligan.html,2.55,10.92,2026-12-26T09:00:00Z,2026-12-26 03:00:00 CST,8.37,12
+Yellow River at Milligan,02368000,Okaloosa County,https://gulfcoastgauges.com/usgs/yellow-river-at-milligan.html,2.55,10.93,2026-12-26T10:00:00Z,2026-12-26 04:00:00 CST,8.38,12
 Escambia River near Century,02375500,Santa Rosa County,https://gulfcoastgauges.com/usgs/escambia-river-near-century.html,4.83,14.76,2026-12-26T05:00:00Z,2026-12-25 23:00:00 CST,9.93,17
 Choctawhatchee River near Bruce,02366500,Walton County,https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html,9.15,15.96,2026-12-26T09:45:00Z,2026-12-26 03:45:00 CST,6.81,14
 Perdido River at Barrineau Park,02376500,Escambia County,https://gulfcoastgauges.com/usgs/perdido-river-at-barrineau-park.html,2.02,14.5,2026-12-24T04:30:00Z,2026-12-23 22:30:00 CST,12.48,13
