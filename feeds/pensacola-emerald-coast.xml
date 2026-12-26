@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/pensacola-emerald-coast.xml" rel="self" type="application/rss+xml"/>
 <description>Escambia, Okaloosa, Santa Rosa and Walton counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 14:20:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:35:04 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 26 at 7:37AM CST until December 27 at 6:00PM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.668d9c44384e1d60ac6ee076e95fd0009f338a4c.001.1</guid><pubDate>Sat, 26 Dec 2026 13:37:00 GMT</pubDate><description>Flood Warning issued December 26 at 7:37AM CST until December 27 at 6:00PM CST by NWS Mobile AL Issued Dec 26, 2026 at 7:37 AM CST, expires Dec 26, 2026 at 7:45 PM CST. Area: Okaloosa, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -73,31 +73,6 @@ early tomorrow afternoon.
 - Flood History...This crest compares to a previous crest of 18.9
 feet on 04/04/2005.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.47818e7e0855d7a96ba748f82960db1e944651c8.001.1</guid><pubDate>Sat, 26 Dec 2026 02:22:00 GMT</pubDate><description>Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL Issued Dec 25, 2026 at 8:22 PM CST, expires Dec 26, 2026 at 8:30 AM CST. Area: Okaloosa, FL.
-
-...The Flood Warning continues for the following river in Florida...
-
-Shoal River Near Crestview affecting Okaloosa County.
-
-For the Shoal River...including Crestview...Minor flooding is
-forecast.
-
-* WHAT...Minor flooding is occurring and minor flooding is forecast.
-
-* WHERE...Shoal River near Crestview.
-
-* WHEN...Until Sunday evening.
-
-* IMPACTS...At 11.0 feet, flooding becomes a threat to the Trevor
-Court and Rattlesnake Bluff areas.
-
-* ADDITIONAL DETAILS...
-- At 7:15 PM CST Friday the stage was 11.3 feet.
-- Forecast...The river is expected to fall below flood stage early
-Sunday afternoon and continue falling to 7.5 feet by Wednesday
-evening.
-- Flood stage is 8.0 feet.
-- http://www.weather.gov/safety/flood Text as issued by NWS Mobile AL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.9b167d0716f01e1f82a0727033c7325b1d46a853.004.1</guid><pubDate>Sat, 26 Dec 2026 02:10:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:10 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning is extended for the following rivers in

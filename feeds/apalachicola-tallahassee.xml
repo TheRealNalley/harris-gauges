@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/apalachicola-tallahassee.xml" rel="self" type="application/rss+xml"/>
 <description>Franklin, Leon, Liberty and Wakulla counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 14:20:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:35:04 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#apalachicola-tallahassee</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.b990ba2a35948ab2271a29d0132b7c86ac44f8c0.001.1</guid><pubDate>Sat, 26 Dec 2026 02:54:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:54PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 9:54 PM EST, expires Dec 26, 2026 at 11:00 AM EST. Area: Calhoun, FL; Franklin, FL; Gulf, FL; Liberty, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -30,7 +30,7 @@ early Tuesday morning.
 - Flood History...This crest compares to a previous crest of 20.5
 feet on 04/11/2022.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#apalachicola-tallahassee</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.004.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 9:06 PM EST, expires Dec 26, 2026 at 10:15 AM EST. Area: Gadsden, FL; Leon, FL.
+<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#apalachicola-tallahassee</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 9:06 PM EST, expires Dec 26, 2026 at 10:15 AM EST. Area: Gadsden, FL; Leon, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
 
@@ -49,23 +49,25 @@ Georgia...
 Ochlockonee River near Thomasville (US 84) affecting Grady and
 Thomas Counties.
 
-* WHAT...Moderate flooding is occurring and moderate flooding is
+* WHAT...Minor flooding is occurring and moderate flooding is
 forecast.
 
-* WHERE...Ochlockonee River near Concord (CR 12).
+* WHERE...Ochlockonee River near Havana (US 27).
 
 * WHEN...Until further notice.
 
-* IMPACTS...At 44.0 feet, Major flood level. Homes flood along county
-highway 12.
+* IMPACTS...At 31.0 feet, Iron Bridge Road (CR-153) in Gadsden County
+is prone to flooding just north of the river crossing. Residences
+several miles downstream of the gage site near US-90 on the Leon
+County side will have water in their backyards.
 
 * ADDITIONAL DETAILS...
-- At 8:46 PM EST Friday the stage was 40.9 feet.
-- Forecast...The river is expected to rise to a crest of 43.1 feet
-early tomorrow afternoon.
-- Flood stage is 36.0 feet.
-- Flood History...This crest compares to a previous crest of 43.1
-feet on 02/27/2013.
+- At 8:15 PM EST Friday the stage was 26.2 feet.
+- Forecast...The river is expected to rise to a crest of 31.7 feet
+early Sunday morning.
+- Flood stage is 26.0 feet.
+- Flood History...This crest compares to a previous crest of 31.7
+feet on 10/05/1994.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#apalachicola-tallahassee</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.001.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 9:06 PM EST, expires Dec 26, 2026 at 10:15 AM EST. Area: Leon, FL; Liberty, FL; Wakulla, FL.
 
@@ -110,7 +112,7 @@ will then fall below flood stage early Wednesday afternoon.
 - Flood History...This crest compares to a previous crest of 22.6
 feet on 04/17/1947.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#apalachicola-tallahassee</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 9:06 PM EST, expires Dec 26, 2026 at 10:15 AM EST. Area: Gadsden, FL; Leon, FL.
+<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#apalachicola-tallahassee</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.004.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 9:06 PM EST, expires Dec 26, 2026 at 10:15 AM EST. Area: Gadsden, FL; Leon, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
 
@@ -129,25 +131,23 @@ Georgia...
 Ochlockonee River near Thomasville (US 84) affecting Grady and
 Thomas Counties.
 
-* WHAT...Minor flooding is occurring and moderate flooding is
+* WHAT...Moderate flooding is occurring and moderate flooding is
 forecast.
 
-* WHERE...Ochlockonee River near Havana (US 27).
+* WHERE...Ochlockonee River near Concord (CR 12).
 
 * WHEN...Until further notice.
 
-* IMPACTS...At 31.0 feet, Iron Bridge Road (CR-153) in Gadsden County
-is prone to flooding just north of the river crossing. Residences
-several miles downstream of the gage site near US-90 on the Leon
-County side will have water in their backyards.
+* IMPACTS...At 44.0 feet, Major flood level. Homes flood along county
+highway 12.
 
 * ADDITIONAL DETAILS...
-- At 8:15 PM EST Friday the stage was 26.2 feet.
-- Forecast...The river is expected to rise to a crest of 31.7 feet
-early Sunday morning.
-- Flood stage is 26.0 feet.
-- Flood History...This crest compares to a previous crest of 31.7
-feet on 10/05/1994.
+- At 8:46 PM EST Friday the stage was 40.9 feet.
+- Forecast...The river is expected to rise to a crest of 43.1 feet
+early tomorrow afternoon.
+- Flood stage is 36.0 feet.
+- Flood History...This crest compares to a previous crest of 43.1
+feet on 02/27/2013.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Ochlockonee River near Havana: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/ochlockonee-river-near-havana.html</link><guid isPermaLink="false">over|usgs/ochlockonee-river-near-havana.html|2026-12-26T00:15:00+00:00</guid><pubDate>Sat, 26 Dec 2026 00:35:03 GMT</pubDate><description>Reading 26.03 ft at Dec 25, 2026 at 7:15 PM EST: at or above minor flood stage. USGS gauge, Leon County, Apalachicola. The latest reading and its history: https://gulfcoastgauges.com/usgs/ochlockonee-river-near-havana.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 <item><title>Ochlockonee River near Bloxham: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/ochlockonee-river-near-bloxham.html</link><guid isPermaLink="false">over|usgs/ochlockonee-river-near-bloxham.html|2026-12-25T08:15:00+00:00</guid><pubDate>Fri, 25 Dec 2026 08:50:04 GMT</pubDate><description>Reading 20.03 ft at Dec 25, 2026 at 3:15 AM EST: at or above minor flood stage. USGS gauge, Leon County, Apalachicola. The latest reading and its history: https://gulfcoastgauges.com/usgs/ochlockonee-river-near-bloxham.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
