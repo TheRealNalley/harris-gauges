@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/all.xml" rel="self" type="application/rss+xml"/>
 <description>Every region from the Rio Grande to Apalachicola. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 08:50:04 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 09:05:40 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 26 at 2:17AM EST until December 30 at 4:00PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.720d0555356b162af9b491ca2dc5e3670f055417.004.1</guid><pubDate>Sat, 26 Dec 2026 07:17:00 GMT</pubDate><description>Flood Warning issued December 26 at 2:17AM EST until December 30 at 4:00PM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 1:17 AM CST, expires Dec 26, 2026 at 1:30 PM CST. Area: Holmes, FL; Washington, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -134,29 +134,6 @@ afternoon.
 - Flood History...This crest compares to a previous crest of 28.9
 feet on 03/02/2013.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 8:24PM CST until December 26 at 2:51AM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.bf3ea0685810979ede158fa8d90ad456e53df95a.001.1</guid><pubDate>Sat, 26 Dec 2026 02:24:00 GMT</pubDate><description>Flood Warning issued December 25 at 8:24PM CST until December 26 at 2:51AM CST by NWS Mobile AL Issued Dec 25, 2026 at 8:24 PM CST, expires Dec 26, 2026 at 3:00 AM CST. Area: Covington, AL; Escambia, AL; Okaloosa, FL; Santa Rosa, FL.
-
-...The Flood Warning is extended for the following river in
-Florida...Alabama...
-
-Blackwater River Near Baker affecting Covington, Okaloosa, Escambia
-and Santa Rosa Counties.
-
-* WHAT...Minor flooding is occurring.
-
-* WHERE...Blackwater River near Baker.
-
-* WHEN...Until late tonight.
-
-* IMPACTS...At 11.0 feet, minor flooding of secondary roads and
-lowlands from the Highway 4 Bridge downstream.
-
-* ADDITIONAL DETAILS...
-- At 8:00 PM CST Friday the stage was 11.2 feet.
-- Forecast...The river is expected to fall below flood stage this
-evening and continue falling to 4.1 feet by Wednesday evening.
-- Flood stage is 11.0 feet.
-- http://www.weather.gov/safety/flood Text as issued by NWS Mobile AL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.47818e7e0855d7a96ba748f82960db1e944651c8.001.1</guid><pubDate>Sat, 26 Dec 2026 02:22:00 GMT</pubDate><description>Flood Warning issued December 25 at 8:22PM CST until December 27 at 6:00PM CST by NWS Mobile AL Issued Dec 25, 2026 at 8:22 PM CST, expires Dec 26, 2026 at 8:30 AM CST. Area: Okaloosa, FL.
 
 ...The Flood Warning continues for the following river in Florida...
@@ -254,6 +231,45 @@ early Sunday afternoon.
 - Flood History...This crest compares to a previous crest of 18.9
 feet on 04/04/2005.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
+<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Gadsden, FL; Leon, FL.
+
+...The Flood Warning continues for the following rivers in Florida...
+
+Ochlockonee River near Bloxham (SR 20) affecting Wakulla, Leon and
+Liberty Counties.
+
+Ochlockonee River near Havana (US 27) affecting Leon and Gadsden
+Counties.
+
+Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden
+Counties.
+
+...The Flood Warning is extended for the following rivers in
+Georgia...
+
+Ochlockonee River near Thomasville (US 84) affecting Grady and
+Thomas Counties.
+
+* WHAT...Minor flooding is occurring and moderate flooding is
+forecast.
+
+* WHERE...Ochlockonee River near Havana (US 27).
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 31.0 feet, Iron Bridge Road (CR-153) in Gadsden County
+is prone to flooding just north of the river crossing. Residences
+several miles downstream of the gage site near US-90 on the Leon
+County side will have water in their backyards.
+
+* ADDITIONAL DETAILS...
+- At 8:15 PM EST Friday the stage was 26.2 feet.
+- Forecast...The river is expected to rise to a crest of 31.7 feet
+early Sunday morning.
+- Flood stage is 26.0 feet.
+- Flood History...This crest compares to a previous crest of 31.7
+feet on 10/05/1994.
+- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.001.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST until December 31 at 1:00AM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Leon, FL; Liberty, FL; Wakulla, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -333,45 +349,6 @@ early tomorrow afternoon.
 - Flood stage is 36.0 feet.
 - Flood History...This crest compares to a previous crest of 43.1
 feet on 02/27/2013.
-- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1</guid><pubDate>Sat, 26 Dec 2026 02:06:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:06PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:06 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Gadsden, FL; Leon, FL.
-
-...The Flood Warning continues for the following rivers in Florida...
-
-Ochlockonee River near Bloxham (SR 20) affecting Wakulla, Leon and
-Liberty Counties.
-
-Ochlockonee River near Havana (US 27) affecting Leon and Gadsden
-Counties.
-
-Ochlockonee River near Concord (CR 12) affecting Leon and Gadsden
-Counties.
-
-...The Flood Warning is extended for the following rivers in
-Georgia...
-
-Ochlockonee River near Thomasville (US 84) affecting Grady and
-Thomas Counties.
-
-* WHAT...Minor flooding is occurring and moderate flooding is
-forecast.
-
-* WHERE...Ochlockonee River near Havana (US 27).
-
-* WHEN...Until further notice.
-
-* IMPACTS...At 31.0 feet, Iron Bridge Road (CR-153) in Gadsden County
-is prone to flooding just north of the river crossing. Residences
-several miles downstream of the gage site near US-90 on the Leon
-County side will have water in their backyards.
-
-* ADDITIONAL DETAILS...
-- At 8:15 PM EST Friday the stage was 26.2 feet.
-- Forecast...The river is expected to rise to a crest of 31.7 feet
-early Sunday morning.
-- Flood stage is 26.0 feet.
-- Flood History...This crest compares to a previous crest of 31.7
-feet on 10/05/1994.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Choctawhatchee River near Bruce: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html</link><guid isPermaLink="false">over|usgs/choctawhatchee-river-near-bruce.html|2026-12-26T00:45:00+00:00</guid><pubDate>Sat, 26 Dec 2026 01:05:03 GMT</pubDate><description>Reading 14.09 ft at Dec 25, 2026 at 6:45 PM CST: at or above minor flood stage. USGS gauge, Walton County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 <item><title>Ochlockonee River near Havana: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/ochlockonee-river-near-havana.html</link><guid isPermaLink="false">over|usgs/ochlockonee-river-near-havana.html|2026-12-26T00:15:00+00:00</guid><pubDate>Sat, 26 Dec 2026 00:35:03 GMT</pubDate><description>Reading 26.03 ft at Dec 25, 2026 at 6:15 PM CST: at or above minor flood stage. USGS gauge, Leon County, Apalachicola. The latest reading and its history: https://gulfcoastgauges.com/usgs/ochlockonee-river-near-havana.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
