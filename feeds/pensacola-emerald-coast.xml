@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/pensacola-emerald-coast.xml" rel="self" type="application/rss+xml"/>
 <description>Escambia, Okaloosa, Santa Rosa and Walton counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 15:05:04 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:20:04 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 26 at 9:45AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.b4d097b34cb6d9f13de2d340147ce3302d109f83.002.1</guid><pubDate>Sat, 26 Dec 2026 14:45:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:45AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:45 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -103,42 +103,6 @@ restricted above this level.
 at 12:45 AM CST Saturday was 15.3 feet.
 - Forecast...The river is expected to rise to a crest of 19.0 feet
 early tomorrow afternoon.
-- Flood stage is 14.0 feet.
-- Flood History...This crest compares to a previous crest of 18.9
-feet on 04/04/2005.
-- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.9b167d0716f01e1f82a0727033c7325b1d46a853.004.1</guid><pubDate>Sat, 26 Dec 2026 02:10:00 GMT</pubDate><description>Flood Warning issued December 25 at 9:10PM EST by NWS Tallahassee FL Issued Dec 25, 2026 at 8:10 PM CST, expires Dec 26, 2026 at 9:15 AM CST. Area: Walton, FL; Washington, FL.
-
-...The Flood Warning is extended for the following rivers in
-Alabama...Florida...
-
-Choctawhatchee River at Geneva (SR 52) affecting Geneva County.
-
-Choctawhatchee River near Caryville (US 90) affecting Washington
-and Holmes Counties.
-
-Choctawhatchee River near Newton (SR 134) affecting Dale County.
-
-...The Flood Warning continues for the following rivers in Florida...
-
-Choctawhatchee River near Bruce (SR 20) affecting Walton and
-Washington Counties.
-
-* WHAT...Minor flooding is occurring and moderate flooding is
-forecast.
-
-* WHERE...Choctawhatchee River near Bruce (SR 20).
-
-* WHEN...Until further notice.
-
-* IMPACTS...At 19.0 feet, In Walton County, several structures not
-elevated on BH Reddick Road flood. Access into the area is severely
-restricted above this level.
-
-* ADDITIONAL DETAILS...
-- At 7:45 PM CST Friday the stage was 14.3 feet.
-- Forecast...The river is expected to rise to a crest of 19.0 feet
-early Sunday afternoon.
 - Flood stage is 14.0 feet.
 - Flood History...This crest compares to a previous crest of 18.9
 feet on 04/04/2005.
