@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/all.xml" rel="self" type="application/rss+xml"/>
 <description>Every region from the Rio Grande to Apalachicola. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 16:35:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 16:50:03 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 26 at 9:45AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.b4d097b34cb6d9f13de2d340147ce3302d109f83.002.1</guid><pubDate>Sat, 26 Dec 2026 14:45:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:45AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:45 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -134,7 +134,7 @@ morning.
 - Flood History...This crest compares to a previous crest of 28.9
 feet on 03/02/2013.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 26 at 9:34AM EST until December 30 at 7:00PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.002.1</guid><pubDate>Sat, 26 Dec 2026 14:34:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:34AM EST until December 30 at 7:00PM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:34 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Gadsden, FL; Leon, FL.
+<item><title>Flood Warning: Flood Warning issued December 26 at 9:34AM EST until December 30 at 1:00AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.001.1</guid><pubDate>Sat, 26 Dec 2026 14:34:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:34AM EST until December 30 at 1:00AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:34 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Leon, FL; Liberty, FL; Wakulla, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
 Georgia...
@@ -151,26 +151,25 @@ Grady Counties.
 Ochlockonee River near Havana (US 27) affecting Leon and Gadsden
 Counties.
 
-* WHAT...Moderate flooding is occurring and moderate flooding is
-forecast.
+* WHAT...Minor flooding is forecast.
 
-* WHERE...Ochlockonee River near Concord (CR 12).
+* WHERE...Ochlockonee River near Bloxham (SR 20).
 
-* WHEN...Until Wednesday evening.
+* WHEN...Until late Tuesday night.
 
-* IMPACTS...At 44.0 feet, Major flood level. Homes flood along county
-highway 12.
+* IMPACTS...At 22.0 feet, Water begins to affect more homes along all
+of Crooked Road in Leon County. Further downstream in Wakulla
+County, most of Easy Street South is flooded. Water will encroach
+on residences at the end of the road.
 
 * ADDITIONAL DETAILS...
-- At 8:46 AM EST Saturday the stage was 42.3 feet.
-- Recent Activity...The maximum river stage in the 24 hours ending
-at 8:46 AM EST Saturday was 42.3 feet.
-- Forecast...The river is expected to rise to a crest of 42.4 feet
-this afternoon. It will then fall below flood stage Wednesday
-morning.
-- Flood stage is 36.0 feet.
-- Flood History...This crest compares to a previous crest of 43.1
-feet on 02/27/2013.
+- At 8:15 AM EST Saturday the stage was 18.2 feet.
+- Forecast...The river is expected to rise above flood stage late
+tomorrow morning to a crest of 21.7 feet early Monday morning. It
+will then fall below flood stage early Tuesday afternoon.
+- Flood stage is 20.0 feet.
+- Flood History...This crest compares to a previous crest of 22.0
+feet on 03/02/1994.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 26 at 9:34AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.004.1</guid><pubDate>Sat, 26 Dec 2026 14:34:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:34AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:34 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Gadsden, FL; Leon, FL.
 
@@ -211,7 +210,7 @@ just after midnight tonight.
 - Flood History...This crest compares to a previous crest of 31.4
 feet on 03/06/1991.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 26 at 9:34AM EST until December 30 at 1:00AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.001.1</guid><pubDate>Sat, 26 Dec 2026 14:34:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:34AM EST until December 30 at 1:00AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:34 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Leon, FL; Liberty, FL; Wakulla, FL.
+<item><title>Flood Warning: Flood Warning issued December 26 at 9:34AM EST until December 30 at 7:00PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.002.1</guid><pubDate>Sat, 26 Dec 2026 14:34:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:34AM EST until December 30 at 7:00PM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:34 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Gadsden, FL; Leon, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
 Georgia...
@@ -228,25 +227,26 @@ Grady Counties.
 Ochlockonee River near Havana (US 27) affecting Leon and Gadsden
 Counties.
 
-* WHAT...Minor flooding is forecast.
+* WHAT...Moderate flooding is occurring and moderate flooding is
+forecast.
 
-* WHERE...Ochlockonee River near Bloxham (SR 20).
+* WHERE...Ochlockonee River near Concord (CR 12).
 
-* WHEN...Until late Tuesday night.
+* WHEN...Until Wednesday evening.
 
-* IMPACTS...At 22.0 feet, Water begins to affect more homes along all
-of Crooked Road in Leon County. Further downstream in Wakulla
-County, most of Easy Street South is flooded. Water will encroach
-on residences at the end of the road.
+* IMPACTS...At 44.0 feet, Major flood level. Homes flood along county
+highway 12.
 
 * ADDITIONAL DETAILS...
-- At 8:15 AM EST Saturday the stage was 18.2 feet.
-- Forecast...The river is expected to rise above flood stage late
-tomorrow morning to a crest of 21.7 feet early Monday morning. It
-will then fall below flood stage early Tuesday afternoon.
-- Flood stage is 20.0 feet.
-- Flood History...This crest compares to a previous crest of 22.0
-feet on 03/02/1994.
+- At 8:46 AM EST Saturday the stage was 42.3 feet.
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 8:46 AM EST Saturday was 42.3 feet.
+- Forecast...The river is expected to rise to a crest of 42.4 feet
+this afternoon. It will then fall below flood stage Wednesday
+morning.
+- Flood stage is 36.0 feet.
+- Flood History...This crest compares to a previous crest of 43.1
+feet on 02/27/2013.
 - http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Flood Warning: Flood Warning issued December 26 at 7:37AM CST until December 27 at 6:00PM CST by NWS Mobile AL</title><link>https://gulfcoastgauges.com/alerts/</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.668d9c44384e1d60ac6ee076e95fd0009f338a4c.001.1</guid><pubDate>Sat, 26 Dec 2026 13:37:00 GMT</pubDate><description>Flood Warning issued December 26 at 7:37AM CST until December 27 at 6:00PM CST by NWS Mobile AL Issued Dec 26, 2026 at 7:37 AM CST, expires Dec 26, 2026 at 7:45 PM CST. Area: Okaloosa, FL.
 
