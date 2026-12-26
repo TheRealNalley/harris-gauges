@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/pensacola-emerald-coast.xml" rel="self" type="application/rss+xml"/>
 <description>Escambia, Okaloosa, Santa Rosa and Walton counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 19:20:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:35:03 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 26 at 9:45AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.b4d097b34cb6d9f13de2d340147ce3302d109f83.002.1</guid><pubDate>Sat, 26 Dec 2026 14:45:00 GMT</pubDate><description>Flood Warning issued December 26 at 9:45AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 8:45 AM CST, expires Dec 26, 2026 at 9:45 PM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
@@ -68,45 +68,6 @@ tomorrow afternoon and continue falling to 7.5 feet Thursday
 morning.
 - Flood stage is 8.0 feet.
 - http://www.weather.gov/safety/flood Text as issued by NWS Mobile AL.</description></item>
-<item><title>Flood Warning: Flood Warning issued December 26 at 2:17AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.720d0555356b162af9b491ca2dc5e3670f055417.002.1</guid><pubDate>Sat, 26 Dec 2026 07:17:00 GMT</pubDate><description>Flood Warning issued December 26 at 2:17AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 1:17 AM CST, expires Dec 26, 2026 at 1:30 PM CST. Area: Walton, FL; Washington, FL.
-
-...The Flood Warning continues for the following rivers in Florida...
-Alabama...
-
-Choctawhatchee River near Bruce (SR 20) affecting Walton and
-Washington Counties.
-
-Choctawhatchee River at Geneva (SR 52) affecting Geneva County.
-
-Choctawhatchee River near Caryville (US 90) affecting Washington
-and Holmes Counties.
-
-...The Flood Warning is cancelled for the following rivers in
-Alabama...
-
-Choctawhatchee River near Newton (SR 134) affecting Dale County.
-
-* WHAT...Minor flooding is occurring and moderate flooding is
-forecast.
-
-* WHERE...Choctawhatchee River near Bruce (SR 20).
-
-* WHEN...Until further notice.
-
-* IMPACTS...At 19.0 feet, In Walton County, several structures not
-elevated on BH Reddick Road flood. Access into the area is severely
-restricted above this level.
-
-* ADDITIONAL DETAILS...
-- At 12:45 AM CST Saturday the stage was 15.3 feet.
-- Recent Activity...The maximum river stage in the 24 hours ending
-at 12:45 AM CST Saturday was 15.3 feet.
-- Forecast...The river is expected to rise to a crest of 19.0 feet
-early tomorrow afternoon.
-- Flood stage is 14.0 feet.
-- Flood History...This crest compares to a previous crest of 18.9
-feet on 04/04/2005.
-- http://www.weather.gov/safety/flood Text as issued by NWS Tallahassee FL.</description></item>
 <item><title>Choctawhatchee River near Bruce: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html</link><guid isPermaLink="false">over|usgs/choctawhatchee-river-near-bruce.html|2026-12-26T00:45:00+00:00</guid><pubDate>Sat, 26 Dec 2026 01:05:03 GMT</pubDate><description>Reading 14.09 ft at Dec 25, 2026 at 6:45 PM CST: at or above minor flood stage. USGS gauge, Walton County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/choctawhatchee-river-near-bruce.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 <item><title>Big Coldwater Creek near Milton: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/big-coldwater-creek-near-milton.html</link><guid isPermaLink="false">over|usgs/big-coldwater-creek-near-milton.html|2026-12-24T18:00:00+00:00</guid><pubDate>Thu, 24 Dec 2026 18:20:03 GMT</pubDate><description>Reading 10.10 ft at Dec 24, 2026 at 12:00 PM CST: at or above minor flood stage. USGS gauge, Santa Rosa County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/big-coldwater-creek-near-milton.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
 <item><title>Shoal River near Crestview: at or above minor flood stage</title><link>https://gulfcoastgauges.com/usgs/shoal-river-near-crestview.html</link><guid isPermaLink="false">over|usgs/shoal-river-near-crestview.html|2026-12-24T05:15:00+00:00</guid><pubDate>Thu, 24 Dec 2026 05:50:04 GMT</pubDate><description>Reading 8.03 ft at Dec 23, 2026 at 11:15 PM CST: at or above minor flood stage. USGS gauge, Okaloosa County, Pensacola. The latest reading and its history: https://gulfcoastgauges.com/usgs/shoal-river-near-crestview.html. Readings are as published by the agency, can be in error, and say nothing about what the water will do.</description></item>
