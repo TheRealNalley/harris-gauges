@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/pensacola-emerald-coast.xml" rel="self" type="application/rss+xml"/>
 <description>Escambia, Okaloosa, Santa Rosa and Walton counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 26 Dec 2026 12:35:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:50:04 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued December 26 at 2:17AM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#pensacola-emerald-coast</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.720d0555356b162af9b491ca2dc5e3670f055417.002.1</guid><pubDate>Sat, 26 Dec 2026 07:17:00 GMT</pubDate><description>Flood Warning issued December 26 at 2:17AM EST by NWS Tallahassee FL Issued Dec 26, 2026 at 1:17 AM CST, expires Dec 26, 2026 at 1:30 PM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
