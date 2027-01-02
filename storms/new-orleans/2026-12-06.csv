@@ -1,0 +1,44 @@
+gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
+Bogue Falaya River at Boston St. at Covington,07375175,St. Tammany Parish,https://gulfcoastgauges.com/usgs/bogue-falaya-river-at-boston-st-at-covington.html,1.68,1.88,2026-12-06T12:30:00Z,2026-12-06 06:30:00 CST,0.2,6
+Bayou Liberty near Slidell,07374581,St. Tammany Parish,https://gulfcoastgauges.com/usgs/bayou-liberty-near-slidell.html,1.74,1.81,2026-12-06T08:45:00Z,2026-12-06 02:45:00 CST,0.07,7
+Pearl River at I-10 near Slidell,02492700,St. Tammany Parish,https://gulfcoastgauges.com/usgs/pearl-river-at-i-10-near-slidell.html,3.56,3.74,2026-12-07T09:45:00Z,2026-12-07 03:45:00 CST,0.18,10
+Pearl River at Pearl River,02492600,St. Tammany Parish,https://gulfcoastgauges.com/usgs/pearl-river-at-pearl-river.html,6.18,6.37,2026-12-07T10:00:00Z,2026-12-07 04:00:00 CST,0.19,14
+Bogue Chitto River near Bush,02492000,St. Tammany Parish,https://gulfcoastgauges.com/usgs/bogue-chitto-river-near-bush.html,3.15,3.3,2026-12-08T17:15:00Z,2026-12-08 11:15:00 CST,0.15,11
+Tangipahoa River at Robert,07375500,Tangipahoa Parish,https://gulfcoastgauges.com/usgs/tangipahoa-river-at-robert.html,6.45,6.78,2026-12-08T17:45:00Z,2026-12-08 11:45:00 CST,0.33,15
+Bogue Falaya River near Camp Covington,07375105,St. Tammany Parish,https://gulfcoastgauges.com/usgs/bogue-falaya-river-near-camp-covington.html,34.72,34.78,2026-12-07T23:00:00Z,2026-12-07 17:00:00 CST,0.06,45
+Tchefuncte River near Covington,07375050,St. Tammany Parish,https://gulfcoastgauges.com/usgs/tchefuncte-river-near-covington.html,9.38,9.41,2026-12-06T11:30:00Z,2026-12-06 05:30:00 CST,0.03,20
+Tangipahoa River near Kentwood,07375300,Tangipahoa Parish,https://gulfcoastgauges.com/usgs/tangipahoa-river-near-kentwood.html,1.37,2.06,2026-12-07T11:00:00Z,2026-12-07 05:00:00 CST,0.69,13
+Pearl River near Bogalusa,02489500,Washington Parish,https://gulfcoastgauges.com/usgs/pearl-river-near-bogalusa.html,6.79,7.03,2026-12-08T22:15:00Z,2026-12-08 16:15:00 CST,0.24,18
+Tchefuncte River near Folsom,07375000,St. Tammany Parish,https://gulfcoastgauges.com/usgs/tchefuncte-river-near-folsom.html,5,4.99,2026-12-06T09:00:00Z,2026-12-06 03:00:00 CST,-0.01,16
+Bogue Chitto River at Franklinton,02491500,Washington Parish,https://gulfcoastgauges.com/usgs/bogue-chitto-river-at-franklinton.html,0.5,0.75,2026-12-07T20:15:00Z,2026-12-07 14:15:00 CST,0.25,12
+Natalbany River at Baptist,07376500,Tangipahoa Parish,https://gulfcoastgauges.com/usgs/natalbany-river-at-baptist.html,3.71,3.98,2026-12-07T18:00:00Z,2026-12-07 12:00:00 CST,0.27,16
+Tangipahoa River near Amite,07375430,Tangipahoa Parish,https://gulfcoastgauges.com/usgs/tangipahoa-river-near-amite.html,5.07,5.4,2026-12-08T00:00:00Z,2026-12-07 18:00:00 CST,0.33,21
+East Pearl River at I-59 near Nicholson,02492511,St. Tammany Parish,https://gulfcoastgauges.com/usgs/east-pearl-river-at-i-59-near-nicholson.html,12.35,12.35,2026-12-06T08:30:00Z,2026-12-06 02:30:00 CST,0.0,
+Mississippi River at Belle Chasse,07374525,Plaquemines Parish,https://gulfcoastgauges.com/usgs/mississippi-river-at-belle-chasse.html,8.5,9.28,2026-12-07T04:30:00Z,2026-12-06 22:30:00 CST,0.78,
+Reggio Canal near Wills Point,073745253,Plaquemines Parish,https://gulfcoastgauges.com/usgs/reggio-canal-near-wills-point.html,1.4,1.47,2026-12-06T10:00:00Z,2026-12-06 04:00:00 CST,0.07,
+Crooked Bayou northwest of Lake Cuatro Caballo near Delacroix,073745257,Plaquemines Parish,https://gulfcoastgauges.com/usgs/crooked-bayou-northwest-of-lake-cuatro-caballo-near-delacroix.html,5.94,6,2026-12-07T05:15:00Z,2026-12-06 23:15:00 CST,0.06,
+Northeast Bay Gardene near Point-A-LA-Hache,07374527,Plaquemines Parish,https://gulfcoastgauges.com/usgs/northeast-bay-gardene-near-point-a-la-hache.html,1.24,1.98,2026-12-08T03:15:00Z,2026-12-07 21:15:00 CST,0.74,
+Bogue Falaya at Covington,07375170,St. Tammany Parish,https://gulfcoastgauges.com/usgs/bogue-falaya-at-covington.html,4.01,4.05,2026-12-07T00:30:00Z,2026-12-06 18:30:00 CST,0.04,
+Abita River north of Abita Springs,07375222,St. Tammany Parish,https://gulfcoastgauges.com/usgs/abita-river-north-of-abita-springs.html,7.22,7.39,2026-12-08T09:30:00Z,2026-12-08 03:30:00 CST,0.17,
+Tchefuncte River at Madisonville,07375230,St. Tammany Parish,https://gulfcoastgauges.com/usgs/tchefuncte-river-at-madisonville.html,1.21,1.31,2026-12-06T11:00:00Z,2026-12-06 05:00:00 CST,0.1,
+Tangipahoa River near Ponchatoula,07375650,Tangipahoa Parish,https://gulfcoastgauges.com/usgs/tangipahoa-river-near-ponchatoula.html,4.91,5.08,2026-12-08T22:45:00Z,2026-12-08 16:45:00 CST,0.17,
+Airline Canal at Blind River near Gramercy,07380212,St. James Parish,https://gulfcoastgauges.com/usgs/airline-canal-at-blind-river-near-gramercy.html,0.74,1.03,2026-12-06T18:15:00Z,2026-12-06 12:15:00 CST,0.29,
+Pass Manchac near Lake Maurepas,073802302,St. John the Baptist Parish,https://gulfcoastgauges.com/usgs/pass-manchac-near-lake-maurepas.html,0.95,1.17,2026-12-06T12:45:00Z,2026-12-06 06:45:00 CST,0.22,
+Naomi Diversion Canal near Naomi,07380238,Plaquemines Parish,https://gulfcoastgauges.com/usgs/naomi-diversion-canal-near-naomi.html,1.74,2.18,2026-12-07T08:30:00Z,2026-12-07 02:30:00 CST,0.44,
+Caminada Pass northwest of Grand Isle,07380249,Jefferson Parish,https://gulfcoastgauges.com/usgs/caminada-pass-northwest-of-grand-isle.html,2.31,3.48,2026-12-07T03:00:00Z,2026-12-06 21:00:00 CST,1.17,
+Barataria Waterway at Mud Lake south of Lafitte,073802511,Jefferson Parish,https://gulfcoastgauges.com/usgs/barataria-waterway-at-mud-lake-south-of-lafitte.html,6.6,7.5,2026-12-07T02:00:00Z,2026-12-06 20:00:00 CST,0.9,
+Hackberry Bay northwest of Grand Isle,073802512,Jefferson Parish,https://gulfcoastgauges.com/usgs/hackberry-bay-northwest-of-grand-isle.html,3.65,4.59,2026-12-07T02:15:00Z,2026-12-06 20:15:00 CST,0.94,
+Barataria Pass at Grand Isle,073802516,Jefferson Parish,https://gulfcoastgauges.com/usgs/barataria-pass-at-grand-isle.html,7.02,8.36,2026-12-07T02:15:00Z,2026-12-06 20:15:00 CST,1.34,
+Empire Waterway south of Empire,07380260,Plaquemines Parish,https://gulfcoastgauges.com/usgs/empire-waterway-south-of-empire.html,5.14,6.81,2026-12-07T01:00:00Z,2026-12-06 19:00:00 CST,1.67,
+Barataria Bay near Grand Terre Island,291929089562600,Jefferson Parish,https://gulfcoastgauges.com/usgs/barataria-bay-near-grand-terre-island.html,2.39,3.62,2026-12-07T01:00:00Z,2026-12-06 19:00:00 CST,1.23,
+Little Lake near Bay Dosgris east of Galliano,292800090060000,Jefferson Parish,https://gulfcoastgauges.com/usgs/little-lake-near-bay-dosgris-east-of-galliano.html,5.22,5.67,2026-12-07T04:15:00Z,2026-12-06 22:15:00 CST,0.45,
+Wilkinson Bayou cutoff north of Wilkinson Bay,292939089544400,Plaquemines Parish,https://gulfcoastgauges.com/usgs/wilkinson-bayou-cutoff-north-of-wilkinson-bay.html,5.24,6.22,2026-12-07T02:30:00Z,2026-12-06 20:30:00 CST,0.98,
+Delacroix Canal near Caernarvon,294925089532101,Plaquemines Parish,https://gulfcoastgauges.com/usgs/delacroix-canal-near-caernarvon.html,5.73,5.83,2026-12-06T11:00:00Z,2026-12-06 05:00:00 CST,0.1,
+Lake Cataouatche at Whiskey Canal south of Waggaman,2951190901217,Jefferson Parish,https://gulfcoastgauges.com/usgs/lake-cataouatche-at-whiskey-canal-south-of-waggaman.html,6.91,7.08,2026-12-06T20:15:00Z,2026-12-06 14:15:00 CST,0.17,
+Caernarvon Outfall Channel at Caernarvon,295124089542100,Plaquemines Parish,https://gulfcoastgauges.com/usgs/caernarvon-outfall-channel-at-caernarvon.html,1.52,1.64,2026-12-06T11:30:00Z,2026-12-06 05:30:00 CST,0.12,
+Davis Pond Freshwater Diversion near Boutte,295501090190400,St. Charles Parish,https://gulfcoastgauges.com/usgs/davis-pond-freshwater-diversion-near-boutte.html,9.82,10.24,2026-12-07T07:15:00Z,2026-12-07 01:15:00 CST,0.42,
+Y-Pipeline Canal in Bayou Sauvage NWR at New Orleans East,300703089522700,Orleans Parish,https://gulfcoastgauges.com/usgs/y-pipeline-canal-in-bayou-sauvage-nwr-at-new-orleans-east.html,5.37,5.48,2026-12-06T20:00:00Z,2026-12-06 14:00:00 CST,0.11,
+"Maurepas Swamp near Hope Canal, north of Garyville",300740090382500,St. John the Baptist Parish,https://gulfcoastgauges.com/usgs/maurepas-swamp-near-hope-canal-north-of-garyville.html,1.23,1.31,2026-12-06T21:45:00Z,2026-12-06 15:45:00 CST,0.08,
+Rigolets at Highway 90 near Slidell,301001089442600,Orleans Parish,https://gulfcoastgauges.com/usgs/rigolets-at-highway-90-near-slidell.html,2.19,2.31,2026-12-07T06:30:00Z,2026-12-07 00:30:00 CST,0.12,
+L Pontchartrain at Crossover 4 near Mandeville,301200090072400,St. Tammany Parish,https://gulfcoastgauges.com/usgs/l-pontchartrain-at-crossover-4-near-mandeville.html,0.75,0.84,2026-12-06T10:00:00Z,2026-12-06 04:00:00 CST,0.09,
+Lake Pontchartrain at Mandeville,302144090052401,St. Tammany Parish,https://gulfcoastgauges.com/usgs/lake-pontchartrain-at-mandeville.html,1.13,1.25,2026-12-06T11:30:00Z,2026-12-06 05:30:00 CST,0.12,

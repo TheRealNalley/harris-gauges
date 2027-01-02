@@ -1,0 +1,8 @@
+gauge,usgs_site,county,page,level_before_ft,peak_ft,peak_time_utc,peak_time_local,rise_ft,nws_minor_flood_stage_ft
+Bayou Lafourche at Napoleonville,07380500,Assumption Parish,https://gulfcoastgauges.com/usgs/bayou-lafourche-at-napoleonville.html,5.01,5.4,2026-12-23T21:00:00Z,2026-12-23 15:00:00 CST,0.39,
+Bayou Lafourche at Thibodaux,07381000,Lafourche Parish,https://gulfcoastgauges.com/usgs/bayou-lafourche-at-thibodaux.html,3.12,4.07,2026-12-23T09:30:00Z,2026-12-23 03:30:00 CST,0.95,
+Bayou Lafourche at Lockport,07381150,Lafourche Parish,https://gulfcoastgauges.com/usgs/bayou-lafourche-at-lockport.html,4.84,5.53,2026-12-23T19:30:00Z,2026-12-23 13:30:00 CST,0.69,
+Caillou Lake (Sister Lake) southwest of Dulac,07381349,Terrebonne Parish,https://gulfcoastgauges.com/usgs/caillou-lake-sister-lake-southwest-of-dulac.html,0.38,2.88,2026-12-23T05:15:00Z,2026-12-22 23:15:00 CST,2.5,
+Company Canal at Highway 1 at Lockport,07381350,Lafourche Parish,https://gulfcoastgauges.com/usgs/company-canal-at-highway-1-at-lockport.html,1.52,2.27,2026-12-23T17:00:00Z,2026-12-23 11:00:00 CST,0.75,
+Company Canal at Salt Barrier near Lockport,07381355,Lafourche Parish,https://gulfcoastgauges.com/usgs/company-canal-at-salt-barrier-near-lockport.html,2.25,2.84,2026-12-23T16:00:00Z,2026-12-23 10:00:00 CST,0.59,
+Belle River at Highway 70 near Pierre Part,07381454,Assumption Parish,https://gulfcoastgauges.com/usgs/belle-river-at-highway-70-near-pierre-part.html,0.99,1.4,2026-12-23T16:45:00Z,2026-12-23 10:45:00 CST,0.41,
