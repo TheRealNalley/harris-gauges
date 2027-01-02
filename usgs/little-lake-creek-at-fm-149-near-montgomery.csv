@@ -3641,3 +3641,4 @@ reading_time_utc,reading_time_central,gage_height_ft,approval_status
 2027-01-02T03:15:00Z,2027-01-01 21:15:00 CST,207.98,Provisional
 2027-01-02T04:15:00Z,2027-01-01 22:15:00 CST,207.99,Provisional
 2027-01-02T05:15:00Z,2027-01-01 23:15:00 CST,207.98,Provisional
+2027-01-02T06:15:00Z,2027-01-02 00:15:00 CST,207.99,Provisional
