@@ -5,7 +5,7 @@
 <atom:link href="https://gulfcoastgauges.com/feeds/panama-city.xml" rel="self" type="application/rss+xml"/>
 <description>Bay, Calhoun, Gulf, Holmes and Washington counties. A new item when a gauge goes over its flood reference (top of bank, an NWS flood stage or a coastal flood threshold), and each NWS flood, coastal flood or tropical alert as issued. Quiet when the water is. Readings and official text only: no forecasts. Checked every 15 minutes.</description>
 <language>en-us</language><ttl>15</ttl>
-<lastBuildDate>Sat, 02 Jan 2027 08:20:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:35:03 GMT</lastBuildDate>
 <item><title>Flood Warning: Flood Warning issued January 1 at 10:46PM EST until January 2 at 4:00PM EST by NWS Tallahassee FL</title><link>https://gulfcoastgauges.com/alerts/#panama-city</link><guid isPermaLink="false">nws|urn:oid:2.49.0.1.840.0.0298f5b7e9eba3881573abe493f60aaa087d6790.001.1</guid><pubDate>Sat, 02 Jan 2027 03:46:00 GMT</pubDate><description>Flood Warning issued January 1 at 10:46PM EST until January 2 at 4:00PM EST by NWS Tallahassee FL Issued Jan 1, 2027 at 9:46 PM CST, expires Jan 2, 2027 at 8:45 AM CST. Area: Walton, FL; Washington, FL.
 
 ...The Flood Warning continues for the following rivers in Florida...
